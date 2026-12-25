@@ -26,12 +26,24 @@
     "maxZ": 389.0
   },
   "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0,
+    "maxHeight": 20.1777,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
   "images": {
     "satellite": {
       "file": "satellite.webp",
       "width": 2048,
       "height": 2048,
-      "sha256": "27a300da917f7975b6524ea5663219fedc861db7406ec1371eeed61a504145f8"
+      "sha256": "6f091d4a329a338fd4dfd35a3820d4c6014dd51841b669fc17b1e030f0ab36a4"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "7b4aadf7aa61a25e17abc99c1768b40ebee65cbbb8009732388cd5e035a7366f"
     },
     "thumbnail": {
       "file": "thumbnail.webp",

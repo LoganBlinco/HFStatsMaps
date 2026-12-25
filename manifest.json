@@ -9,10 +9,11 @@
       ],
       "views": [
         "satellite",
+        "tactical",
         "thumbnail"
       ],
       "metadata": "maps/CrossHills/metadata.json",
-      "sha256": "972f40e4d9c40faa6f63b0638669378adbb92235266ec69789de5e2e158b5616"
+      "sha256": "0e696c2dc4af7147a103e4ca1d66e06349ccb2ffc957b90bfa92773a32d68ed4"
     },
     "FausbergForest": {
       "name": "Fausberg Forest",
@@ -22,10 +23,11 @@
       ],
       "views": [
         "satellite",
+        "tactical",
         "thumbnail"
       ],
       "metadata": "maps/FausbergForest/metadata.json",
-      "sha256": "ee8256e47331c2c6814b8b6e4e0c06e396c090f6ee865f44281cf6eb107f6bfc"
+      "sha256": "39e637144aad2275c4e2798deb9a13e457cb3534cd34cdd5e30784e8aea8e52b"
     },
     "Oasis": {
       "name": "Oasis",
@@ -34,10 +36,11 @@
       ],
       "views": [
         "satellite",
+        "tactical",
         "thumbnail"
       ],
       "metadata": "maps/Oasis/metadata.json",
-      "sha256": "644b192739764a0a306cd1c4e1d76dd5818068b6dcd761450f3fee842c569479"
+      "sha256": "4b380825806dff069f611bf82cf00bb354e040470295752037127014caeecd0b"
     },
     "PalisadeArena": {
       "name": "Palisade Arena",
@@ -47,10 +50,11 @@
       ],
       "views": [
         "satellite",
+        "tactical",
         "thumbnail"
       ],
       "metadata": "maps/PalisadeArena/metadata.json",
-      "sha256": "fd75168e2106ee0a05e25b0e1347cec885078de2124f56951225d5aa84f75cfc"
+      "sha256": "e109eca0b6d17576e2592da95a04bdf6c9338145c2429b527d4634e6f3e9a69f"
     },
     "PolarWoods": {
       "name": "Polar Woods",
@@ -60,10 +64,11 @@
       ],
       "views": [
         "satellite",
+        "tactical",
         "thumbnail"
       ],
       "metadata": "maps/PolarWoods/metadata.json",
-      "sha256": "e86e1b42e72f8df3d22805b053ebc308851a6e296e3a9ef9ead1fefb3ba24c24"
+      "sha256": "624ea45e9ccf9e2231e5eae86fa88f0f22da4422be49017f75bc2c37392c3034"
     }
   }
 }
