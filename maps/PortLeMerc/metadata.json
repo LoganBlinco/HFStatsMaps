@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "PortLeMerc",
+  "displayName": "Port LeMerc",
+  "aliases": [
+    "Port LeMerc",
+    "PortLeMerc"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -326.8399963378906,
+      "maxX": 373.1600036621094,
+      "minZ": -400.0,
+      "maxZ": 300.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -326.8399963378906,
+    "maxX": 373.1600036621094,
+    "minZ": -400.0,
+    "maxZ": 300.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -25.8548,
+    "maxHeight": 13.5336,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "7eeb1e44f97a8d35971664811f231bd5e01d7332bb7ac7fc27128d679c24582e"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "4842f6085b60a19a6b054c07dbb6e6cfd7a806513377c035905a862ee081a378"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "3da64f795a0c4f75e876f6e8d74e914a985efd1a702285bd28b84a0d572be8ed"
+    }
+  }
+}

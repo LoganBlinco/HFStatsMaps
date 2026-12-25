@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "CampSalamanca",
+  "displayName": "Camp Salamanca",
+  "aliases": [
+    "Camp Salamanca",
+    "CampSalamanca"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -264.0,
+      "maxX": 236.0,
+      "minZ": -249.0,
+      "maxZ": 251.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -264.0,
+    "maxX": 236.0,
+    "minZ": -249.0,
+    "maxZ": 251.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 2.6465,
+    "maxHeight": 27.3796,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "365daab67c6398eccf1af5b71815c86db9ef5c536b2e1fb476db2d0be73df39a"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "09058a7a5e4731565bfde3c053a422e8428895c9f5fbde684d49f25592b647c9"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "ccc0ddd6368f34e2621eb12eee24f826f73f348cfbf42d4f07910a27d8ce637a"
+    }
+  }
+}

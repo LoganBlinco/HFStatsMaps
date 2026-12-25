@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Charleville",
+  "displayName": "Charleville",
+  "aliases": [
+    "Charleville"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -300.0,
+      "maxX": 300.0,
+      "minZ": -300.0,
+      "maxZ": 300.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -300.0,
+    "maxX": 300.0,
+    "minZ": -300.0,
+    "maxZ": 300.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 3.2402,
+    "maxHeight": 24.3353,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a224399c5675467fa909d607e87d2e4760e2d966fac760255b3f4469eb61ef80"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "97728cc81ee97eab8cb7da933156f0ef74d490577a036620fccc385c7a597bea"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "ded4fded6daf3165e45de2b734794922d6f2aae3c6259582ce5bcca3bb07caff"
+    }
+  }
+}

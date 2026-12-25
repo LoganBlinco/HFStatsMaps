@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "SacredArena",
+  "displayName": "Sacred Arena",
+  "aliases": [
+    "Sacred Arena",
+    "SacredArena"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -246.0,
+      "maxX": 354.0,
+      "minZ": -334.0,
+      "maxZ": 266.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -246.0,
+    "maxX": 354.0,
+    "minZ": -334.0,
+    "maxZ": 266.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 1.4237,
+    "maxHeight": 14.4122,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "879c656cb126331438bee0c94be0401d3be1429a722ac041b1088011f30c6fa3"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "06f1bae043390c530e3d7de535e3208b7c3f4d05a7c62431833b142f5db74ab3"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "40e5409133426cd1e55c59abe0260ee9b02fa2abad0d2a410eb245aca256d461"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Linburg",
+  "displayName": "Linburg",
+  "aliases": [
+    "Linburg"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -272.79998779296875,
+      "maxX": 277.20001220703125,
+      "minZ": -297.1999816894531,
+      "maxZ": 252.80001831054688
+    }
+  },
+  "terrainBounds": {
+    "minX": -272.79998779296875,
+    "maxX": 277.20001220703125,
+    "minZ": -297.1999816894531,
+    "maxZ": 252.80001831054688
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -14.9996,
+    "maxHeight": 8.9099,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "12144b7ec9f898120c9ed7f7a4fe4f11960c2f2c9988bbaf6932491e5bb25adc"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "5b49f324d858c35c7c82e6cd0c29f48d4539ea0e6e5b284f265b00a4dd123103"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "1e5e326ec92984aeb63675356194632cb8bf7b47d150ee8c9bfe5095a687370e"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BonnieCrags",
+  "displayName": "Bonnie Crags",
+  "aliases": [
+    "Bonnie Crags",
+    "BonnieCrags"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -324.0,
+      "maxX": 376.0,
+      "minZ": -349.0,
+      "maxZ": 351.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -324.0,
+    "maxX": 376.0,
+    "minZ": -349.0,
+    "maxZ": 351.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -7.0,
+    "maxHeight": 26.7301,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "1d77762b4330dfd89154b1c0ecfb055bf6cef89fbfe2ecb9e53a0bdf69041f58"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "28d74837d854c6348102baf00dd2204c5f65b19e8df656a6eaec5109010d0375"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "6507290d1a9b317090a6bee457afcced5c447833b6a68bd4d6a95eb8aea3d862"
+    }
+  }
+}

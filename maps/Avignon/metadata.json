@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Avignon",
+  "displayName": "Avignon",
+  "aliases": [
+    "Avignon"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -384.0,
+      "maxX": 416.0,
+      "minZ": -405.0,
+      "maxZ": 395.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -384.0,
+    "maxX": 416.0,
+    "minZ": -405.0,
+    "maxZ": 395.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -1.0,
+    "maxHeight": 45.8229,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "af1361fcf5ba02f55e5e2435b2cb0ebac1e80fea740c7919a414d533c9989545"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "83157aa633eb91952cb230a98a0998ecf49bf686c288afcdb107e6d2d43f0bf9"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "38c2a2b32170a6ab565d174990f306f6ddc79d2176a62da5ba340e46b0a20b9e"
+    }
+  }
+}

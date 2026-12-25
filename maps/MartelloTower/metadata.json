@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "MartelloTower",
+  "displayName": "Martello Tower",
+  "aliases": [
+    "Martello Tower",
+    "MartelloTower"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -593.0000305175781,
+      "maxX": 206.99996948242188,
+      "minZ": -364.00000190734863,
+      "maxZ": 435.99999809265137
+    }
+  },
+  "terrainBounds": {
+    "minX": -593.0000305175781,
+    "maxX": 206.99996948242188,
+    "minZ": -364.00000190734863,
+    "maxZ": 435.99999809265137
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -15.0016,
+    "maxHeight": 19.9737,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "37770b742a02c36af22dcdc8af83fffa7cec77a1dc35cc792cd41fc5473a33fc"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "3e74b06122ebd3a5510912a8fc16cf8e00b82ce4d0dc084f20466ca3d52d4d3e"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "e71dde03880d64e6da822562545d51902e72441b6acdb4790c5ebedce6f24a35"
+    }
+  }
+}

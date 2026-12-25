@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "CharredTides",
+  "displayName": "Charred Tides",
+  "aliases": [
+    "Charred Tides",
+    "CharredTides"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -1193.0,
+      "maxX": 1607.0,
+      "minZ": -1664.5,
+      "maxZ": 1135.5
+    }
+  },
+  "terrainBounds": {
+    "minX": -1193.0,
+    "maxX": 1607.0,
+    "minZ": -1664.5,
+    "maxZ": 1135.5
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -31.0942,
+    "maxHeight": 42.9337,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "f6d7a8d1734011fd7e467a900c1d984a0b7b330ba1dd6d96dad228f99b3b4178"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d69b68783cf32411d044ee76df37cb3958553bd8818e4fab5888691a24142176"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "7b0914dd8281a9aeac394053d827516371c9e4cd3e3ddacd74956dbd2b138efc"
+    }
+  }
+}

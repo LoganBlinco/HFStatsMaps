@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Camden",
+  "displayName": "Camden",
+  "aliases": [
+    "Camden"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -350.3497543334961,
+      "maxX": 349.6502456665039,
+      "minZ": -349.5433349609375,
+      "maxZ": 350.4566650390625
+    }
+  },
+  "terrainBounds": {
+    "minX": -350.3497543334961,
+    "maxX": 349.6502456665039,
+    "minZ": -349.5433349609375,
+    "maxZ": 350.4566650390625
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 4.6857,
+    "maxHeight": 24.8285,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "170f6002418f21f74fe9504188a15a5a694aad06386af0344f139075ad924f8d"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "323baff725e409cad34d48982222c563b76ecb7ae5a9187594982bacf86ab102"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "82fa0e2f15241f813aaed5a4286d29a7caca6cd1838c10c1660e58acfa2ebb4a"
+    }
+  }
+}

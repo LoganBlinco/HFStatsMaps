@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ErnestRidge",
+  "displayName": "Ernest Ridge",
+  "aliases": [
+    "Ernest Ridge",
+    "ErnestRidge"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -277.0,
+      "maxX": 223.0,
+      "minZ": -228.0,
+      "maxZ": 272.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -277.0,
+    "maxX": 223.0,
+    "minZ": -228.0,
+    "maxZ": 272.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 2.1655,
+    "maxHeight": 20.0511,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "34915e6e76448517f29bc766a93cf44087ce799d3a7a97281da17b20bdd043aa"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "b57e6e85aa875030c1fb4e76ed333a29e07812fc297ce8f164da8cf3920e61b9"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "0d545b596c57ef2a32abe2fb444e16ea45f22fe30f819a1f034a9431f9850eae"
+    }
+  }
+}

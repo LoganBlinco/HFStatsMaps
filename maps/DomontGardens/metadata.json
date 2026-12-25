@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "DomontGardens",
+  "displayName": "Domont Gardens",
+  "aliases": [
+    "Domont Gardens",
+    "DomontGardens"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -350.0,
+      "maxX": 350.0,
+      "minZ": -350.0,
+      "maxZ": 350.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -350.0,
+    "maxX": 350.0,
+    "minZ": -350.0,
+    "maxZ": 350.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -1.8033,
+    "maxHeight": 5.7777,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "fef810715e8e334c7cfca6b3bf6cc4100c2482a8c04a9dbd95dc0b70a830ea7d"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "1938866544d6bc9e6ee99daa8bd63e6eb87b983a9d8383f980e888a856a374a3"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "49765fa4e9f91f5935328f9992db491e4d199df71f9462789ba360897524dff0"
+    }
+  }
+}

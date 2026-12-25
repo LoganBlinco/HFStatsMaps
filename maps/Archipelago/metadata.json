@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Archipelago",
+  "displayName": "Archipelago",
+  "aliases": [
+    "Archipelago"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -402.5,
+      "maxX": 397.5,
+      "minZ": -404.0,
+      "maxZ": 396.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -402.5,
+    "maxX": 397.5,
+    "minZ": -404.0,
+    "maxZ": 396.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -20.0,
+    "maxHeight": 12.0015,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "78bcf9f75c86624c78c5bfc1a365488ae5640aad1fa56b8a2db51fd81bcc0d6b"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "8745f138c6ad13f63985f0f939f0f830e71685eabe3618270703c16cd8fcbda8"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "5bde743b597183a2ce60d23773516cb89acb49d7aa74c42fcf02bca55e0335be"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "SouthSeaCastle",
+  "displayName": "South Sea Castle",
+  "aliases": [
+    "South Sea Castle",
+    "SouthSeaCastle"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -625.3255615234375,
+      "maxX": 1374.6744384765625,
+      "minZ": -1184.3229370117188,
+      "maxZ": 815.6770629882812
+    }
+  },
+  "terrainBounds": {
+    "minX": -625.3255615234375,
+    "maxX": 1374.6744384765625,
+    "minZ": -1184.3229370117188,
+    "maxZ": 815.6770629882812
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -52.4165,
+    "maxHeight": 19.3835,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a6cc9d01db7fe8fbad7e2d648e84b97b011b658c13153707ee3903cc0804c1f6"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "fab07827f5a780bc9da5ef2a1172e055249a6a59ff033b22460eb153432f69c6"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "5d2fea8b273fb5405834588677eb21b4a7a2062494450ed3259a473db0a93df7"
+    }
+  }
+}

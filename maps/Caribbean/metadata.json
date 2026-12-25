@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Caribbean",
+  "displayName": "Caribbean",
+  "aliases": [
+    "Caribbean"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -1418.0,
+      "maxX": 1382.0,
+      "minZ": -1497.0,
+      "maxZ": 1303.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -1418.0,
+    "maxX": 1382.0,
+    "minZ": -1497.0,
+    "maxZ": 1303.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -63.7,
+    "maxHeight": 26.9244,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "f34f32cae0e06c5b01619cf4a9f46a6fcd126a7f7f279815170bfacb429e47d5"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "baa97a6f56d1a199200e56dc7e36eb21e28fabd8c6ad762f72aa9aa7b5ee346f"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "6aae8ccb63d7d97a2f25675c2172d07da39b2ac87f966a42351f635ff164cbbf"
+    }
+  }
+}

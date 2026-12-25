@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Ravenstone",
+  "displayName": "Ravenstone",
+  "aliases": [
+    "Ravenstone"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -299.86705017089844,
+      "maxX": 300.13294982910156,
+      "minZ": -313.36480712890625,
+      "maxZ": 286.63519287109375
+    }
+  },
+  "terrainBounds": {
+    "minX": -299.86705017089844,
+    "maxX": 300.13294982910156,
+    "minZ": -313.36480712890625,
+    "maxZ": 286.63519287109375
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -1.0112,
+    "maxHeight": 20.3952,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "478107fa411a5bf0c32eb0ac652c4fdf41e71159ba00d2d57f1e85997d2cf4e6"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "21959df3179cc6818438ac46556140c7347602925004bcfa9a8160cac45fd857"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "971f4ec4013bebc740d045bdd8b81989c912dd8466026fe40f0b48bfaf045bcf"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "HeroesLanding",
+  "displayName": "Heroes Landing",
+  "aliases": [
+    "Heroes Landing",
+    "HeroesLanding"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -103.70700073242188,
+      "maxX": 496.2929992675781,
+      "minZ": -314.8240051269531,
+      "maxZ": 285.1759948730469
+    }
+  },
+  "terrainBounds": {
+    "minX": -103.70700073242188,
+    "maxX": 496.2929992675781,
+    "minZ": -314.8240051269531,
+    "maxZ": 285.1759948730469
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -29.7638,
+    "maxHeight": 59.3774,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "062cc2cedc82446ed11f84e1f21e2b87b7d72689da9ba22d3019a115f7c9b251"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "2cf3293295d71e5eb9a7228936dccb8abeef43ee9f131fda44e1e811d3915d93"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "5ea228429118c5b7d94e32b018833f16de05da200f5211a09fd7a1e135d2b02b"
+    }
+  }
+}

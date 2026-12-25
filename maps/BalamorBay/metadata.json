@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BalamorBay",
+  "displayName": "Balamor Bay",
+  "aliases": [
+    "Balamor Bay",
+    "BalamorBay"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -353.0,
+      "maxX": 347.0,
+      "minZ": -703.0,
+      "maxZ": -3.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -353.0,
+    "maxX": 347.0,
+    "minZ": -703.0,
+    "maxZ": -3.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -38.1111,
+    "maxHeight": 31.8889,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d01d60fcc06fc36ce26d013cd1582015ea353c6bad338f277a408c5b0266cf06"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "94ed27732ad7228ac2978b263ac4c3bfa221f44d46dbd54e2857200540637694"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "98b28d3b7f9a561eeab23de18f3d27316ce9365258eb352b0f7360dec403272c"
+    }
+  }
+}

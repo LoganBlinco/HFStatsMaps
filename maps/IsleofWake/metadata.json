@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "IsleofWake",
+  "displayName": "Isle of Wake",
+  "aliases": [
+    "Isle of Wake",
+    "IsleofWake"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -351.0,
+      "maxX": 349.0,
+      "minZ": -401.0,
+      "maxZ": 299.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -351.0,
+    "maxX": 349.0,
+    "minZ": -401.0,
+    "maxZ": 299.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -15.0,
+    "maxHeight": 17.137,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "0aed67afb4a4a14c1cd6cb2c73fbf2a1f1843a8a444667f2d3c4dc58bb269ce7"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "9b7b5823558d7cb79f6c2d8605ba6d2352aa8e0c279b9683fa09b60b9328a253"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "e26a3b58dba7a8d852de4305486207a524c476c161f8896a2df9c49cc3526b85"
+    }
+  }
+}

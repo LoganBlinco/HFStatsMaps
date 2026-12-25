@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ChampsdAmbre",
+  "displayName": "Champs d'Ambre",
+  "aliases": [
+    "Champs d'Ambre",
+    "ChampsdAmbre"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -352.0,
+      "maxX": 348.0,
+      "minZ": -320.0,
+      "maxZ": 380.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -352.0,
+    "maxX": 348.0,
+    "minZ": -320.0,
+    "maxZ": 380.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.7081,
+    "maxHeight": 18.0,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "de3f72f4a689f9b8127c62f4e4a69b6ef0633a4b1d172e91a90ba7cabf859b93"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "6c6b0e41fc9da481a1dac032b9c0b7645ac9fc543c839fece56bd1d9add26501"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "168950c4fb9c801410cfdf1c1ebe5b3af5cb9cceb3514cf326df604ce093d5c2"
+    }
+  }
+}

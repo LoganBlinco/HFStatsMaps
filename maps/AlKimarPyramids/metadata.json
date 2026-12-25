@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "AlKimarPyramids",
+  "displayName": "Al Kimar Pyramids",
+  "aliases": [
+    "Al Kimar Pyramids",
+    "AlKimarPyramids"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -257.0,
+      "maxX": 255.0,
+      "minZ": -259.0,
+      "maxZ": 253.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -257.0,
+    "maxX": 255.0,
+    "minZ": -259.0,
+    "maxZ": 253.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 10.0,
+    "maxHeight": 15.0,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "f467b771b24a70ca5205080f18c9490b228df41b0f47573542bf55796e2cd26b"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "888cc52d6058134be21d032362c4894e3cb51767c47bbd8a1d950b40c304dacf"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "67c847a963f6c9717357117ffc407caf9070311228b15cb0265aba7ff8e0ca2b"
+    }
+  }
+}

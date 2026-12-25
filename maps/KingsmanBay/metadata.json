@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "KingsmanBay",
+  "displayName": "Kingsman Bay",
+  "aliases": [
+    "Kingsman Bay",
+    "KingsmanBay"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -299.3999938964844,
+      "maxX": 700.6000061035156,
+      "minZ": -469.0,
+      "maxZ": 531.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -299.3999938964844,
+    "maxX": 700.6000061035156,
+    "minZ": -469.0,
+    "maxZ": 531.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -23.0,
+    "maxHeight": 121.8636,
+    "contourInterval": 10.0,
+    "majorContourInterval": 50.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "2255a8ea33ad8c0a2e4c617318db635aa5f7e854ca2732310429f8d92dc3552d"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "1465c229a677901d9da89d300765895d474e54e2370aa727a6136e5439e92114"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "7b14b51772d21e445ef0d2808eee40e58022d42c244b4fced323287fa04ca413"
+    }
+  }
+}

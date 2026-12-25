@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Foxhole",
+  "displayName": "Foxhole",
+  "aliases": [
+    "Foxhole"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -534.0,
+      "maxX": 466.0,
+      "minZ": -473.0,
+      "maxZ": 527.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -534.0,
+    "maxX": 466.0,
+    "minZ": -473.0,
+    "maxZ": 527.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0,
+    "maxHeight": 56.5281,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "1e588b9b2b13fcb5cd48af5f8824ef092f668dfa1d97ede4c1f88ff0eb7515b6"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "98e6bfa65968549293a98806ab7a7a781f73615c642b38347c39abff07d6cafd"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "04995c7333895d3013f8ba395b022a7bb5e935a28b491b365957cc5130c36d7b"
+    }
+  }
+}

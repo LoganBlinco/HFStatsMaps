@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "AutumnWatch",
+  "displayName": "Autumn Watch",
+  "aliases": [
+    "Autumn Watch",
+    "AutumnWatch"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -149.0,
+      "maxX": 151.0,
+      "minZ": -251.0,
+      "maxZ": 249.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -149.0,
+    "maxX": 151.0,
+    "minZ": -251.0,
+    "maxZ": 249.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 1.0621,
+    "maxHeight": 19.7583,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 1229,
+      "height": 2048,
+      "sha256": "d75da4677008d7ab5cc62ac989806e61e4a48ab8697014fb514aad30e12a4f4b"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 1229,
+      "height": 2048,
+      "sha256": "ec42a5dc029e4e5708f42184c975b3dd3c3522777091006930974d21d194f693"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 230,
+      "height": 384,
+      "sha256": "29d4d29ee0a858916673d6a065c43c4e03d0f5180ab1ce90fedfe1d4340fbf78"
+    }
+  }
+}

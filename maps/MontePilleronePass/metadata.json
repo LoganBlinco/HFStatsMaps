@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "MontePilleronePass",
+  "displayName": "Monte Pillerone Pass",
+  "aliases": [
+    "Monte Pillerone Pass",
+    "MontePilleronePass"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -320.0,
+      "maxX": 380.0,
+      "minZ": -392.0,
+      "maxZ": 308.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -320.0,
+    "maxX": 380.0,
+    "minZ": -392.0,
+    "maxZ": 308.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 58.6889,
+    "maxHeight": 70.9394,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "647c163dd367870189e70b982f100a3c53b2e2b588b8a1928733f962279e9a55"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "3d493a3514e5b6f1c9589f54053a8886fe177a5a2bf8e13a5c063aab2f36fa40"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "6746ed7b7a9540119b80b458a977268efbded0686b31e61eae651ddfe3e79c68"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortArena",
+  "displayName": "Fort Arena",
+  "aliases": [
+    "Fort Arena",
+    "FortArena"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -587.0,
+      "maxX": 413.0,
+      "minZ": -529.0,
+      "maxZ": 471.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -587.0,
+    "maxX": 413.0,
+    "minZ": -529.0,
+    "maxZ": 471.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0,
+    "maxHeight": 28.5857,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "40be76747f78a76227673cfa1fa0ab08d53f2b66afbe0dcea02147d17325ffba"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "60d46c25b8db36246d40366b62f851329780dfe3d9a3422fa8308b7f3f186cb4"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "28eebcf21dd92d7aef6bc9627e7ea71af044a077ca321dd098c333ebf9454167"
+    }
+  }
+}

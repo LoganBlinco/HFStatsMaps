@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortImperial",
+  "displayName": "Fort Imperial",
+  "aliases": [
+    "Fort Imperial",
+    "FortImperial"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -218.0,
+      "maxX": 582.0,
+      "minZ": -241.0,
+      "maxZ": 559.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -218.0,
+    "maxX": 582.0,
+    "minZ": -241.0,
+    "maxZ": 559.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -8.9,
+    "maxHeight": 23.6261,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "6f74fca132adbe2a51063f7ab5b0bb6627d443f1ff0a457b7435951fbf71b920"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "12e4c291f9f0c60272b44929c1cc018ada84747d742f5fd41be7ae589dffb7f9"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "ae18467948ad8b610c7046c50d6f0bca25168eb402ffe31182891dbf7856f417"
+    }
+  }
+}

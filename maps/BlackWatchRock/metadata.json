@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BlackWatchRock",
+  "displayName": "Black Watch Rock",
+  "aliases": [
+    "Black Watch Rock",
+    "BlackWatchRock"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -580.0,
+      "maxX": 620.0,
+      "minZ": -585.0,
+      "maxZ": 615.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -580.0,
+    "maxX": 620.0,
+    "minZ": -585.0,
+    "maxZ": 615.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -22.7403,
+    "maxHeight": 40.8011,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "fbedce5fa13381bb215da04da6e151c6471416a615b84aa7bbcc1565fe6855a4"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "c43d90545ec654fe7414878f6c7dd58025ab1ce44853e8cef76b50da9f245aa1"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "90040762cf2a5c6fbc700f6a65b2d536c27c6aa0d9c0e986276a772b6321671e"
+    }
+  }
+}

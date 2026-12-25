@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "PirateCove",
+  "displayName": "Pirate Cove",
+  "aliases": [
+    "Pirate Cove",
+    "PirateCove"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -607.7042236328125,
+      "maxX": 392.2957763671875,
+      "minZ": -544.37744140625,
+      "maxZ": 455.62255859375
+    }
+  },
+  "terrainBounds": {
+    "minX": -607.7042236328125,
+    "maxX": 392.2957763671875,
+    "minZ": -544.37744140625,
+    "maxZ": 455.62255859375
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -16.8331,
+    "maxHeight": 8.6109,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "76191af557ab647d82bf8b734aa493e8858faa2e7122622724d9eb8fd17df072"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "80289838d7274926cad4beef1455bd851c8e8f75fa9217acbf110ace0b76b252"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "31fbf505337d0560daa650bcdc29f703f5385109fe45d4bd6cf60a93c88c97b4"
+    }
+  }
+}

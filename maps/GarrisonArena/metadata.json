@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "GarrisonArena",
+  "displayName": "Garrison Arena",
+  "aliases": [
+    "Garrison Arena",
+    "GarrisonArena"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -360.0,
+      "maxX": 240.0,
+      "minZ": -243.0,
+      "maxZ": 357.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -360.0,
+    "maxX": 240.0,
+    "minZ": -243.0,
+    "maxZ": 357.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 4.7629,
+    "maxHeight": 30.0,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "c893d769d7d04c71ee4c86294033f627e337529e7d3ee68e5f1ae6b43325b151"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "4da64364165bb4f3976531c2518075e58bbb37aa0672f631ab980802862ef22f"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "5e934f7fada9663c8fd7bca77ed2712a23ed3c789500c127f3b8bbfd0bc76e47"
+    }
+  }
+}

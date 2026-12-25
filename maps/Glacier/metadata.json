@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Glacier",
+  "displayName": "Glacier",
+  "aliases": [
+    "Glacier"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -257.0,
+      "maxX": 243.0,
+      "minZ": -329.0,
+      "maxZ": 171.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -257.0,
+    "maxX": 243.0,
+    "minZ": -329.0,
+    "maxZ": 171.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -9.9998,
+    "maxHeight": 42.7012,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d15f6c4f72498df1a8e76f6d7d18b34a615e4174c41bd190dff5fd5bd17fc8eb"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "60f697d1d85ce6a9a4a92f3a33df1c89ed93765a7d84a13a0d1ac9734d7f01a6"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "3908a82cc744a34d8dfec606e347dc38c18ac249c068acdaf275f609644fae68"
+    }
+  }
+}

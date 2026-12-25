@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortWinston",
+  "displayName": "Fort Winston",
+  "aliases": [
+    "Fort Winston",
+    "FortWinston"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -577.3255615234375,
+      "maxX": 1422.6744384765625,
+      "minZ": -903.3229370117188,
+      "maxZ": 1096.6770629882812
+    }
+  },
+  "terrainBounds": {
+    "minX": -577.3255615234375,
+    "maxX": 1422.6744384765625,
+    "minZ": -903.3229370117188,
+    "maxZ": 1096.6770629882812
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -52.4166,
+    "maxHeight": 19.3835,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "9d200fb098629e74b15c1ceab84bfb280f9bc73775df62026f19a11a996fb3d4"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "fac8802fcebd0f0344f99e667fa9d1d34121d68ed1c7f5499bf186ae472ad066"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "6d7ccfde34d9b3c290ebb90360e24c381b7bdc7f98291461b5be615bbfb7a1a2"
+    }
+  }
+}

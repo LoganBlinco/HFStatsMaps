@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "PatriotFarm",
+  "displayName": "Patriot Farm",
+  "aliases": [
+    "Patriot Farm",
+    "PatriotFarm"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -499.92200469970703,
+      "maxX": 300.07799530029297,
+      "minZ": -499.72901153564453,
+      "maxZ": 300.27098846435547
+    }
+  },
+  "terrainBounds": {
+    "minX": -499.92200469970703,
+    "maxX": 300.07799530029297,
+    "minZ": -499.72901153564453,
+    "maxZ": 300.27098846435547
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 9.9799,
+    "maxHeight": 26.0941,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "e96f70c15624649edb07190710bf2ec74915abd22c89c38992bef741a2e46e89"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "50871e4356ddc9dfff1e4d46b8c1ce65f454e1affe19c9fd49ebb90f4cd80935"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "5b8e52496c591ac5956d1e642f33cd845352353dc57e5c3c89dfd5866fc00a43"
+    }
+  }
+}

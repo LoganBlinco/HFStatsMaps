@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "TahirDesert",
+  "displayName": "Tahir Desert",
+  "aliases": [
+    "Tahir Desert",
+    "TahirDesert"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -319.0,
+      "maxX": 331.0,
+      "minZ": -306.0,
+      "maxZ": 344.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -319.0,
+    "maxX": 331.0,
+    "minZ": -306.0,
+    "maxZ": 344.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0,
+    "maxHeight": 18.4087,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "aa30d999ac5ee0eb0a1900387e750115f600c5deb8833335bc1ef3ca7bc028d5"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "17b0ae26f194917a8e13d8ca9e61b13ddf8e4b33073c5d07cf2b0f2482ddda6d"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "687bdc207c4cf477706eb160b0d0f15e891407b5db74866451a0371cb963ff6d"
+    }
+  }
+}

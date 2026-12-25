@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "LochGlen",
+  "displayName": "Loch Glen",
+  "aliases": [
+    "Loch Glen",
+    "LochGlen"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -450.0,
+      "maxX": 450.0,
+      "minZ": -450.0,
+      "maxZ": 450.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -450.0,
+    "maxX": 450.0,
+    "minZ": -450.0,
+    "maxZ": 450.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -15.0,
+    "maxHeight": 41.4915,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "5c62fe7727f18bd3b888cde1a90814eb332078192345c8a250738f9fb1859bc7"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "9b981ce1fb763ef545b07453006a02f0eb6b5fad03b57abaaf358d546c7676a2"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "708d016f088d25cb06aaeca0150e63a5b5da456c65b476da93d7f88d1bbee9dc"
+    }
+  }
+}

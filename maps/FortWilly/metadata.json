@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortWilly",
+  "displayName": "Fort Willy",
+  "aliases": [
+    "Fort Willy",
+    "FortWilly"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -445.858154296875,
+      "maxX": 454.141845703125,
+      "minZ": -456.3274230957031,
+      "maxZ": 443.6725769042969
+    }
+  },
+  "terrainBounds": {
+    "minX": -445.858154296875,
+    "maxX": 454.141845703125,
+    "minZ": -456.3274230957031,
+    "maxZ": 443.6725769042969
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -5.1835,
+    "maxHeight": 57.6438,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "cce9d476bb14210f5c853f9a9ce715d3e823b17dad6ad36e9febabf357d2c29c"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "5736aaec6e8000c4ee904c26a40a4f516ee55295c37e0b861ee2eb5d51954331"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "69601b53544994fd1d8865d0c84f3bcbb2dadbb19113b536177bdcd0bf020a09"
+    }
+  }
+}

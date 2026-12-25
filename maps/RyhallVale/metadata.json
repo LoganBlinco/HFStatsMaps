@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "RyhallVale",
+  "displayName": "Ryhall Vale",
+  "aliases": [
+    "Ryhall Vale",
+    "RyhallVale"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -410.1218795776367,
+      "maxX": 389.8781204223633,
+      "minZ": -391.23016357421875,
+      "maxZ": 408.76983642578125
+    }
+  },
+  "terrainBounds": {
+    "minX": -410.1218795776367,
+    "maxX": 389.8781204223633,
+    "minZ": -391.23016357421875,
+    "maxZ": 408.76983642578125
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 44.9061,
+    "maxHeight": 107.2883,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "906494e8aea11a19cad251123f8cd4ba71c68d4a00853d99f2cbcbf0f3a1f81a"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "44c7ebbe1ede334856fa70fea8b4ff85a2a1061f8286c6387ed19586a1e11ca6"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "d218e8e4906845f129e0a1b8782a5248ed7002ed7c5c3f39b6ce92e3a1df59e6"
+    }
+  }
+}

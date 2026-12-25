@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "HudreeMarsh",
+  "displayName": "Hudree Marsh",
+  "aliases": [
+    "Hudree Marsh",
+    "HudreeMarsh"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -495.0,
+      "maxX": 505.0,
+      "minZ": -467.0,
+      "maxZ": 533.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -495.0,
+    "maxX": 505.0,
+    "minZ": -467.0,
+    "maxZ": 533.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -5.1126,
+    "maxHeight": 15.9458,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "3a4dfae7a5251bafd6e65c9fefdb39a19b995480c6b94222cc2a479f00929007"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "730a3734d005e735ef1daf509ba55f4565801ca0f5dcbdb1e2221833add2c7f0"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "8ec3e008973c4c8bca9f2e32958a8c8fbc3694b2d25982c59170aa38bba3e990"
+    }
+  }
+}

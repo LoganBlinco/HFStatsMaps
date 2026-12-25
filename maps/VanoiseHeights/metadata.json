@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "VanoiseHeights",
+  "displayName": "Vanoise Heights",
+  "aliases": [
+    "Vanoise Heights",
+    "VanoiseHeights"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -209.0,
+      "maxX": 291.0,
+      "minZ": -283.2001953125,
+      "maxZ": 316.7998046875
+    }
+  },
+  "terrainBounds": {
+    "minX": -209.0,
+    "maxX": 291.0,
+    "minZ": -283.2001953125,
+    "maxZ": 316.7998046875
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 16.6087,
+    "maxHeight": 133.5653,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 1707,
+      "height": 2048,
+      "sha256": "c58c8cf7da0d1c434194c39048769cdd352e35ed3852ac1943c67c5756cb7021"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 1707,
+      "height": 2048,
+      "sha256": "868cc17cf401e79360f4183b50f1dda7be5464749712a636b1c2918a3b42a89f"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 320,
+      "height": 384,
+      "sha256": "54d103a50895395691dc3d75c2ccec9dfb280f2c4930c13ab6dabaa73348ad35"
+    }
+  }
+}

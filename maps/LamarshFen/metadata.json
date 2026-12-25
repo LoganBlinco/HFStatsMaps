@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "LamarshFen",
+  "displayName": "Lamarsh Fen",
+  "aliases": [
+    "Lamarsh Fen",
+    "LamarshFen"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -282.0,
+      "maxX": 318.0,
+      "minZ": -271.0,
+      "maxZ": 329.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -282.0,
+    "maxX": 318.0,
+    "minZ": -271.0,
+    "maxZ": 329.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0,
+    "maxHeight": 16.1359,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "e341129c92cb814b0c42fff00110640dda77d299d9fb87119d9bb22fbaee2718"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "bf4031bd37b11cf1597ab4ec062c7ff1fd7d3e352caaaa16acc2285487bec1df"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "553c38dffb7f4477aef1bc6724c0d91e09eaa6a3ec228ee85a67d862911d848a"
+    }
+  }
+}

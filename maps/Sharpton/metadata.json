@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Sharpton",
+  "displayName": "Sharpton",
+  "aliases": [
+    "Sharpton"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -278.70001220703125,
+      "maxX": 321.29998779296875,
+      "minZ": -279.8000183105469,
+      "maxZ": 320.1999816894531
+    }
+  },
+  "terrainBounds": {
+    "minX": -278.70001220703125,
+    "maxX": 321.29998779296875,
+    "minZ": -279.8000183105469,
+    "maxZ": 320.1999816894531
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -2.0303,
+    "maxHeight": 23.4774,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "14d2f7da1a55b7602f23065e2c20465641e2a1965df33ec75e46b4b4cfbf5740"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "7e8d928e0fe40ca2e556a904d9af6c51437d1431b56014949193204f393a6d56"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "565add0e46e2d7309b9ba00d7344042b2ffe742de988666289c2cb985cf61da7"
+    }
+  }
+}

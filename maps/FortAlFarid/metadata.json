@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortAlFarid",
+  "displayName": "Fort Al Farid",
+  "aliases": [
+    "Fort Al Farid",
+    "FortAlFarid"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -490.6999969482422,
+      "maxX": 509.3000030517578,
+      "minZ": -559.700023651123,
+      "maxZ": 440.29997634887695
+    }
+  },
+  "terrainBounds": {
+    "minX": -490.6999969482422,
+    "maxX": 509.3000030517578,
+    "minZ": -559.700023651123,
+    "maxZ": 440.29997634887695
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 7.5,
+    "maxHeight": 43.6106,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d0b7e3b2a9ac7fec578d8b803717d5476d409e79015979fb95592a2ffba9c87c"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "23671e5734347f840e3f01e98110123b1a6e99a21ad6dda3ce649fcf781b208f"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "c01b00c73fe3ec70e506fc39731ae673d9d1c889a3aad1608e682e5cd50f21a6"
+    }
+  }
+}

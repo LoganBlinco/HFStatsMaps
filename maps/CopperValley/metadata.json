@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "CopperValley",
+  "displayName": "Copper Valley",
+  "aliases": [
+    "Copper Valley",
+    "CopperValley"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -400.0,
+      "maxX": 400.0,
+      "minZ": -400.0,
+      "maxZ": 400.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -400.0,
+    "maxX": 400.0,
+    "minZ": -400.0,
+    "maxZ": 400.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -3.7923,
+    "maxHeight": 85.1291,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "68f0d392b96ce1b01b19652e4dff033f20eae3b111d092b5a5420092ae18aa07"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "3a1920b517ac1fb6e90e70564f3a32a1a70792454bf5ea031e4d26c527993947"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "24db89b8ef848108777ebe10486a67f481ce6668596d11482f8e92073e646655"
+    }
+  }
+}

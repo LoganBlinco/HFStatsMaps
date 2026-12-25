@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Junction",
+  "displayName": "Junction",
+  "aliases": [
+    "Junction"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -320.0,
+      "maxX": 380.0,
+      "minZ": -326.0,
+      "maxZ": 374.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -320.0,
+    "maxX": 380.0,
+    "minZ": -326.0,
+    "maxZ": 374.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 20.3381,
+    "maxHeight": 60.0194,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "61268f753a626e5628c7428805358da78f3aff2e3f04ac04ca95d5b0e00d88db"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "fa257c87efeb72b8cb6503d705114193ff1deb630635e41372449fb46f255101"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "2303808f1f3728870be7e874d4d2eaf2d944f7bf038100c88103661f1b879db8"
+    }
+  }
+}

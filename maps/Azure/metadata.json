@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Azure",
+  "displayName": "Azure",
+  "aliases": [
+    "Azure"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -850.0,
+      "maxX": 850.0,
+      "minZ": -850.0,
+      "maxZ": 850.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -850.0,
+    "maxX": 850.0,
+    "minZ": -850.0,
+    "maxZ": 850.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -64.5328,
+    "maxHeight": 31.6447,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "153c93226fd288e4e84e4a0bfbe3a3693dfa29f0e22cac0968b68f61d7262472"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "5e0cd17d8511dba703a8464abb2fd2439b8bb39a0f9b56acd38059f9ad318efd"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "a029a093c28f916c09cc0cdc04f3505315524ff29c91515c746ddcdf8aa26c2b"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "TeacsaIsle",
+  "displayName": "Teacsa Isle",
+  "aliases": [
+    "Teacsa Isle",
+    "TeacsaIsle"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -400.0,
+      "maxX": 400.0,
+      "minZ": -400.0,
+      "maxZ": 400.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -400.0,
+    "maxX": 400.0,
+    "minZ": -400.0,
+    "maxZ": 400.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -20.0,
+    "maxHeight": 9.3811,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "c3f44220a191a9ac3876ff35342468a8d8f4ff4aca21ca81bc221d7d0f07c21a"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "0789a00eed6efe9e4918dc7ae1d8434520c570d75a384b17a9dcd966cdddb320"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "eb54f91e73611acb28fd67dd0ebfdfc40c53278e7afa3cc0944669d3a05a16e0"
+    }
+  }
+}

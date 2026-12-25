@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Sacrifice",
+  "displayName": "Sacrifice",
+  "aliases": [
+    "Sacrifice"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -197.70001220703125,
+      "maxX": 202.29998779296875,
+      "minZ": -180.5500030517578,
+      "maxZ": 219.4499969482422
+    }
+  },
+  "terrainBounds": {
+    "minX": -197.70001220703125,
+    "maxX": 202.29998779296875,
+    "minZ": -180.5500030517578,
+    "maxZ": 219.4499969482422
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 6.8486,
+    "maxHeight": 28.2,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "32f485a1e6b5a8cb531b2cce7e5a4ac83debbc391e46148ae56f60dbea8413be"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "7d72e603f10d43132429b7785b761ad69d93fffd3b3a5270db87c7cba867a17b"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "7d3f0db47a846cbe27771640bcba9cc6f4d64c193e6a79941b5ec35e767fa842"
+    }
+  }
+}

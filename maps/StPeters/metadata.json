@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "StPeters",
+  "displayName": "St Peters",
+  "aliases": [
+    "St Peters",
+    "StPeters"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -497.0,
+      "maxX": 503.0,
+      "minZ": -462.0,
+      "maxZ": 538.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -497.0,
+    "maxX": 503.0,
+    "minZ": -462.0,
+    "maxZ": 538.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 11.9941,
+    "maxHeight": 77.3302,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "ff67f53ec5a84ba31f4667a328b890d1bc55a191dcf39eb9143136f7fb847c66"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "0fcce0ecf5c3ca3221e8ef43f6039d031a83f4191d63c4d1a228b69818b1adab"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "bdd5c3da92a1f3faa78bc8aa4f9b0b74a717a6dfd74190f8694c05123351dbe2"
+    }
+  }
+}

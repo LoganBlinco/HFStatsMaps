@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Canyon",
+  "displayName": "Canyon",
+  "aliases": [
+    "Canyon"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -82.4000015258789,
+      "maxX": 117.5999984741211,
+      "minZ": -94.60000133514404,
+      "maxZ": 105.39999866485596
+    }
+  },
+  "terrainBounds": {
+    "minX": -82.4000015258789,
+    "maxX": 117.5999984741211,
+    "minZ": -94.60000133514404,
+    "maxZ": 105.39999866485596
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 167.9,
+    "maxHeight": 177.8979,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "bbad9e836dd94c18664abde219290b4bc5813bd2be8052274a4c0ae6787abe28"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "82be7e8c23e51af701f835ea4d7e9715ae983b849d4608aa17b121012679390b"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "e2f314b78b0353e65e6e3b896838a85427d8dbc837e8e6599456432b2e51d02b"
+    }
+  }
+}

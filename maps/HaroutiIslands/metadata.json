@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "HaroutiIslands",
+  "displayName": "Harouti Islands",
+  "aliases": [
+    "Harouti Islands",
+    "HaroutiIslands"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -500.0,
+      "maxX": 500.0,
+      "minZ": -500.0000305175781,
+      "maxZ": 499.9999694824219
+    }
+  },
+  "terrainBounds": {
+    "minX": -500.0,
+    "maxX": 500.0,
+    "minZ": -500.0000305175781,
+    "maxZ": 499.9999694824219
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -15.0,
+    "maxHeight": 0.4917,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d04d609af6f3bb8efa351ec1d50f7f25f70596989fe1aadda3f01af9e5423d7f"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "0af2df84c4e0854992889695e62365eaeccd3ca8257d31279189e1a2c815e47f"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "18793d5a5a0899e2f91723eb162f2526fe704b708672a8ac2e4ee2646d243dc0"
+    }
+  }
+}

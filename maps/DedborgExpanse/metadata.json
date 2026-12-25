@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "DedborgExpanse",
+  "displayName": "Dedborg Expanse",
+  "aliases": [
+    "Dedborg Expanse",
+    "DedborgExpanse"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -359.0,
+      "maxX": 341.0,
+      "minZ": -322.0,
+      "maxZ": 378.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -359.0,
+    "maxX": 341.0,
+    "minZ": -322.0,
+    "maxZ": 378.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0,
+    "maxHeight": 21.768,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "9be1ff870dd0f77b020307cc7deba7a348fafaf4d925bbb5d956a0f168b25dd0"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "825560a6cbb66245614419971162e795b6d0c21582d1a2f6a798d84f6eadff48"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "b0ef1cea4245944e84fe53539b940805b326999afdf8908c70dfb57a1ba072e4"
+    }
+  }
+}

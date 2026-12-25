@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BrooklynHeights",
+  "displayName": "Brooklyn Heights",
+  "aliases": [
+    "Brooklyn Heights",
+    "BrooklynHeights"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -500.0,
+      "maxX": 500.0,
+      "minZ": -500.0,
+      "maxZ": 500.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -500.0,
+    "maxX": 500.0,
+    "minZ": -500.0,
+    "maxZ": 500.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 1.0,
+    "maxHeight": 32.5693,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "0f589f7a9fceb1cd6ea5503bcac42beefa5484930b1a29c16ca5b50d7c4a3d21"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "1cbb79a2770aabc5d3494f90a55bffab6e3e7c3e1b70cd32d8ce3cb5449f3a2c"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "329e78bd07dc24ea5a5597c674e0afb04bd12a6eed15ee390e7abae0a903c592"
+    }
+  }
+}

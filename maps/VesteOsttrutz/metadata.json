@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "VesteOsttrutz",
+  "displayName": "Veste Osttrutz",
+  "aliases": [
+    "Veste Osttrutz",
+    "VesteOsttrutz"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -575.2000122070312,
+      "maxX": 424.79998779296875,
+      "minZ": -539.5,
+      "maxZ": 460.5
+    }
+  },
+  "terrainBounds": {
+    "minX": -575.2000122070312,
+    "maxX": 424.79998779296875,
+    "minZ": -539.5,
+    "maxZ": 460.5
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -40.0,
+    "maxHeight": 23.8162,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "2d2245c6e83bf02454b8397403f42f057e8158f735046ab156a06501af70b0af"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "3ea320b4b8f423d8701698395d97607226d858595440e544e322bd2552795e07"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "2b4406e6aca33681d45b39a0656a947ccc8121c71b158459918468768719cc07"
+    }
+  }
+}

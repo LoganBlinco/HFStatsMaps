@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ArendanRiver",
+  "displayName": "Arendan River",
+  "aliases": [
+    "Arendan River",
+    "ArendanRiver"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -368.0,
+      "maxX": 332.0,
+      "minZ": -324.0,
+      "maxZ": 376.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -368.0,
+    "maxX": 332.0,
+    "minZ": -324.0,
+    "maxZ": 376.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -7.1438,
+    "maxHeight": 26.4886,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "58808acda88a06e99c8048c588f04de41a03006194e9707579d673999436e9ff"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d851dbbda38a4e9b0c0592619628fcbbad3f01fe498f9d86003d58d1d631dec1"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "04a1bd53245890d90f438aebec147ce1ac4f45f89836b9c5cec8c5026b6d00f7"
+    }
+  }
+}

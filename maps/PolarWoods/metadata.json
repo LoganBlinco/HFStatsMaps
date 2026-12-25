@@ -37,19 +37,19 @@
       "file": "satellite.webp",
       "width": 2048,
       "height": 2048,
-      "sha256": "3475d064e3044323e771b16f973138415b70a349591d93773705722c40a43b1f"
+      "sha256": "dcf9d292bb339757e6d60133963e77cee7f6cb30e73133f7ab38db21858759a0"
     },
     "tactical": {
       "file": "tactical.webp",
       "width": 2048,
       "height": 2048,
-      "sha256": "66f6c77321026cb519a0a2b8cfb7d3ef36a45fa5e22c9ac58eb42555c91e46cf"
+      "sha256": "f6e2d11033cfaf4c624ca50b32547ac0e5329014d2c02fbc14e205c7def36082"
     },
     "thumbnail": {
       "file": "thumbnail.webp",
       "width": 384,
       "height": 384,
-      "sha256": "209f8a1c30851ca6002cf4d6d923d4f05bf72f55de88cfed32673ac30516f785"
+      "sha256": "97b2f188098274d4e03a84eee4c62ef6344dedb33f9d6d383aa2a9e684fffac2"
     }
   }
 }

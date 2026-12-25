@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "IslasDeRatas",
+  "displayName": "Islas De Ratas",
+  "aliases": [
+    "Islas De Ratas",
+    "IslasDeRatas"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -500.0,
+      "maxX": 500.0,
+      "minZ": -500.0,
+      "maxZ": 500.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -500.0,
+    "maxX": 500.0,
+    "minZ": -500.0,
+    "maxZ": 500.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -20.0,
+    "maxHeight": 36.4366,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "7a10e4fb95eea5eabbbe3a936ffdde4aa63cbb8d66bc6c30bb0dbf310fadd2f5"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "edd6c2047ec2cf596b8437e680ea0753b89a3bbe7710e4abd796cc8e7857ca55"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "4b18091b74183ec441d180850fec6844b79deae8ed6ec289b3bde1eeac91cc89"
+    }
+  }
+}

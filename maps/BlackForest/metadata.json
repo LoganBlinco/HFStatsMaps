@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BlackForest",
+  "displayName": "Black Forest",
+  "aliases": [
+    "Black Forest",
+    "BlackForest"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -351.0,
+      "maxX": 349.0,
+      "minZ": -338.0,
+      "maxZ": 362.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -351.0,
+    "maxX": 349.0,
+    "minZ": -338.0,
+    "maxZ": 362.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0063,
+    "maxHeight": 25.4902,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "36a78c9c0cc471ffcaa3b610781a780be7a3105da0a15d7a400816ca907fd3d6"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "18e7532bfe41cbd18d6ed09f0d25703b1dec9c664629db4111fd3b02e29ea500"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "d15eb2ae52279853d6eacee5a70028293950d803dc8effb8f1d852218b403b6c"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortSalettes",
+  "displayName": "Fort Salettes",
+  "aliases": [
+    "Fort Salettes",
+    "FortSalettes"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -297.8042984008789,
+      "maxX": 726.1957015991211,
+      "minZ": -563.1077117919922,
+      "maxZ": 460.8922882080078
+    }
+  },
+  "terrainBounds": {
+    "minX": -297.8042984008789,
+    "maxX": 726.1957015991211,
+    "minZ": -563.1077117919922,
+    "maxZ": 460.8922882080078
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -202.9251,
+    "maxHeight": -2.9251,
+    "contourInterval": 10.0,
+    "majorContourInterval": 50.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "f67baf6bde8ea3d24c8b4cce204e24733803822dc1b937778c296382fd701fd0"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "9ed7cc9826613163904c8f27d503afb596b6d43040b80816edb5c38a30cbc697"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "f82f35fe0114fd7462585db947dc6e57057094af182ba59e546cd306b6241593"
+    }
+  }
+}

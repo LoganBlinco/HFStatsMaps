@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BlackthornKeep",
+  "displayName": "Blackthorn Keep",
+  "aliases": [
+    "Blackthorn Keep",
+    "BlackthornKeep"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -386.1919860839844,
+      "maxX": 413.8080139160156,
+      "minZ": -449.32000732421875,
+      "maxZ": 350.67999267578125
+    }
+  },
+  "terrainBounds": {
+    "minX": -386.1919860839844,
+    "maxX": 413.8080139160156,
+    "minZ": -449.32000732421875,
+    "maxZ": 350.67999267578125
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -23.9956,
+    "maxHeight": 133.7777,
+    "contourInterval": 10.0,
+    "majorContourInterval": 50.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "e296907845c4ec2eaee47bc8352b0078cb8f2d74ea774bad6cf1d7830dd379d3"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a974b79d1a358d9cbc9ee1e69271f298713226c3f14533a5dcdcf0c8e2069578"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "d9a8c81e7024f63d4d5c1f1d9d149a8bbf371efa2dac38f1028eccb7725c5d59"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "OpenWaters",
+  "displayName": "Open Waters",
+  "aliases": [
+    "Open Waters",
+    "OpenWaters"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -2019.0,
+      "maxX": 1981.0,
+      "minZ": -1988.0,
+      "maxZ": 2012.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -2019.0,
+    "maxX": 1981.0,
+    "minZ": -1988.0,
+    "maxZ": 2012.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -42.1,
+    "maxHeight": -42.1,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "0fa36ae4bd9650ba9532531c9334eaec51b25fcf56751068ca0f47b4630f2a3b"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d916abb719b0a26344ee71e9b3316f1d9b57f63db21555740af10edf12763084"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "f28fb66011a668601dcf2c1d5819a99b2361696329ae6d9117a0448bb8cfd926"
+    }
+  }
+}

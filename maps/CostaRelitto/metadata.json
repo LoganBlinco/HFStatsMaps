@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "CostaRelitto",
+  "displayName": "Costa Relitto",
+  "aliases": [
+    "Costa Relitto",
+    "CostaRelitto"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -257.0,
+      "maxX": 293.0,
+      "minZ": -298.0,
+      "maxZ": 302.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -257.0,
+    "maxX": 293.0,
+    "minZ": -298.0,
+    "maxZ": 302.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -7.5498,
+    "maxHeight": 11.3478,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 1877,
+      "height": 2048,
+      "sha256": "c15a0ea333cb1d08f9cf60e6b57e9925b21aab9f095f69ac5d6a87e0f93e29b5"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 1877,
+      "height": 2048,
+      "sha256": "7b63ea165a7d7626165ca83f0d526b90afb1393cdfa1d7d44869ceaef5b5dad2"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 352,
+      "height": 384,
+      "sha256": "fcfa5daf7285331648708f66fbd50236121e83377c6a61f8766c8bcb1c67678b"
+    }
+  }
+}

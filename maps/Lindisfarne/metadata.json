@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Lindisfarne",
+  "displayName": "Lindisfarne",
+  "aliases": [
+    "Lindisfarne"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -348.20001220703125,
+      "maxX": 351.79998779296875,
+      "minZ": -381.6000061035156,
+      "maxZ": 318.3999938964844
+    }
+  },
+  "terrainBounds": {
+    "minX": -348.20001220703125,
+    "maxX": 351.79998779296875,
+    "minZ": -381.6000061035156,
+    "maxZ": 318.3999938964844
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -10.1407,
+    "maxHeight": 7.0906,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "782e349939a06023339d75432111464ee27d6b331adf554b302c10db830c2d6d"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "271970cfcfdfb6c4ee92832733786509d7cfe1dc69fa61c4ebe09de2ddca80d7"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "a55b8ce3ecdadef0469d6b594994fbc80f3a9662893094ae0669be285e4cefe5"
+    }
+  }
+}

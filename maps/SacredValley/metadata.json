@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "SacredValley",
+  "displayName": "Sacred Valley",
+  "aliases": [
+    "Sacred Valley",
+    "SacredValley"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -207.0,
+      "maxX": 143.0,
+      "minZ": -182.0,
+      "maxZ": 268.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -207.0,
+    "maxX": 143.0,
+    "minZ": -182.0,
+    "maxZ": 268.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 2.0875,
+    "maxHeight": 23.4023,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 1593,
+      "height": 2048,
+      "sha256": "e79db2034b0b28600877ed956cbf021699e12b95b52589bf60618d252b854413"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 1593,
+      "height": 2048,
+      "sha256": "2eb204c320ed0cfb4f8825f46958ba59dd0b1ee493dac4fdbaadae1bb64239e9"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 299,
+      "height": 384,
+      "sha256": "e61b4b49b7ac214c4e7d8c1010bf893c2d2cc255841a6e769fa2a10912d14712"
+    }
+  }
+}

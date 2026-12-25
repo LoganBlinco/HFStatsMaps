@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortChristiana",
+  "displayName": "Fort Christiana",
+  "aliases": [
+    "Fort Christiana",
+    "FortChristiana"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -811.4458770751953,
+      "maxX": 646.8251190185547,
+      "minZ": -643.3023924827576,
+      "maxZ": 772.2045655250549
+    }
+  },
+  "terrainBounds": {
+    "minX": -811.4458770751953,
+    "maxX": 646.8251190185547,
+    "minZ": -643.3023924827576,
+    "maxZ": 772.2045655250549
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 14.4132,
+    "maxHeight": 47.0042,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2110,
+      "height": 2048,
+      "sha256": "89f8d61d514cacefcae7ee4b7eb810f2415eee108f0ad3dc3e3f77a300dec1a5"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2110,
+      "height": 2048,
+      "sha256": "32c159b60a6931d5c5ee29e345fbecb8bd98a8131bb169b36de00c059449313a"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 373,
+      "sha256": "13e08d75b3bc6cd5b2f258bf5141fb9ad18e4c196d5fb61d67dbeebc1db86a93"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "NorstenGorge",
+  "displayName": "Norsten Gorge",
+  "aliases": [
+    "Norsten Gorge",
+    "NorstenGorge"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -299.0,
+      "maxX": 337.0,
+      "minZ": -217.0,
+      "maxZ": 419.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -299.0,
+    "maxX": 337.0,
+    "minZ": -217.0,
+    "maxZ": 419.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 4.3289,
+    "maxHeight": 19.9561,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "93841117aacfa53d022ccb9585f9a667f0de96e1af50e663152543af28e46b67"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "5935a06ca67c928143ad8313298e8d5dba784156ce1f4da6bd0fcad299ce1982"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "380390a3b942813913a8d61d3ed0f6ce8445adf37fd894583dd41db5c409e5f6"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BerktonGreen",
+  "displayName": "Berkton Green",
+  "aliases": [
+    "Berkton Green",
+    "BerktonGreen"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -407.70001220703125,
+      "maxX": 342.29998779296875,
+      "minZ": -393.0,
+      "maxZ": 357.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -407.70001220703125,
+    "maxX": 342.29998779296875,
+    "minZ": -393.0,
+    "maxZ": 357.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 10.8039,
+    "maxHeight": 46.5666,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a619dcdb370c332c30a703105c0e6b1ddb4e1e9e26e9c20448240ff4ed78ad5a"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "5d489bef06a489306d7d66670401871bdc0062cf0e5201022874cb1d36c202b0"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "a2ac11c4dd76be1182fd1b9ba038494c2f02529638dbbfc54eca861292d13d70"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Depot",
+  "displayName": "Depot",
+  "aliases": [
+    "Depot"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -200.0,
+      "maxX": 200.0,
+      "minZ": -200.0,
+      "maxZ": 200.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -200.0,
+    "maxX": 200.0,
+    "minZ": -200.0,
+    "maxZ": 200.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -2.0216,
+    "maxHeight": 24.7867,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "27f15771a922215b76e30db992905604a47da79b219eb27dc8f410935641311f"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "7cb7aa341b09667884a7edd94c76bca3abd926df19fc28eb839eadd789b57acd"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "1ce36d2ae6fe2e9baee7f014580a3c3db3eebf5ae354778297dc295f713e1a6a"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "WatchtowerArena",
+  "displayName": "Watchtower Arena",
+  "aliases": [
+    "Watchtower Arena",
+    "WatchtowerArena"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -375.0,
+      "maxX": 225.0,
+      "minZ": -355.0,
+      "maxZ": 245.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -375.0,
+    "maxX": 225.0,
+    "minZ": -355.0,
+    "maxZ": 245.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 2.1177,
+    "maxHeight": 26.4933,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "abc84800eb2c2c14f95c3ebeea9edfab38b609611e5b15044fc4a84a6b145d38"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "3a27d67ab50b8a4f8c1deee38685ea6518e094c1937e2f8ddbd0224b63707c22"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "f9b8330d81ff3cd5fbaa59fc7b0b90da5ea74b2877d1475cc34cdc9d00a2b026"
+    }
+  }
+}

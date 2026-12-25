@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Countryside",
+  "displayName": "Countryside",
+  "aliases": [
+    "Countryside"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -526.0,
+      "maxX": 474.0,
+      "minZ": -497.0,
+      "maxZ": 503.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -526.0,
+    "maxX": 474.0,
+    "minZ": -497.0,
+    "maxZ": 503.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 11.0,
+    "maxHeight": 181.5182,
+    "contourInterval": 10.0,
+    "majorContourInterval": 50.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "98b4d97338baeab87b509a6ac3e880a8deeb76904d81c0f48b2f1f94c206446c"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "60f101bec2e0ce03ff48d7fafbb029a9353af7a3789a78a9bba730715ef66264"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "70e9ca132e55cb2270152a8769b7abeaa99efb9b2884b1a06e282339fd7caa11"
+    }
+  }
+}

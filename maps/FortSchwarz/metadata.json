@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortSchwarz",
+  "displayName": "Fort Schwarz",
+  "aliases": [
+    "Fort Schwarz",
+    "FortSchwarz"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -330.0,
+      "maxX": 320.0,
+      "minZ": -302.0,
+      "maxZ": 348.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -330.0,
+    "maxX": 320.0,
+    "minZ": -302.0,
+    "maxZ": 348.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 6.3285,
+    "maxHeight": 28.7068,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "453b8faae4145558315e0cafcde9f1452351222d2af5b73ecfa76e699ca5fe20"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "29f2732a997d0af6ce88ea52b747dfb3d175fab535bc67c3b111f6524970bfe9"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "7fcb398b622fe32596967019a3e6c7af7cfdccd746350551d8eaba40427a254f"
+    }
+  }
+}

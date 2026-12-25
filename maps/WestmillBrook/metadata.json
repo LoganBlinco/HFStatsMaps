@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "WestmillBrook",
+  "displayName": "Westmill Brook",
+  "aliases": [
+    "Westmill Brook",
+    "WestmillBrook"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -379.0,
+      "maxX": 321.0,
+      "minZ": -351.0,
+      "maxZ": 349.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -379.0,
+    "maxX": 321.0,
+    "minZ": -351.0,
+    "maxZ": 349.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 44.6072,
+    "maxHeight": 60.1355,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "699091e38dfcbbf6375a1aae7cd2c82355fbdc9a58ae361839b0a4cc42806f14"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "290c2f9416fbb423f84bf54985024ca500ce31a895da3dd915c9245ecee5cd8f"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "a7e811823907f62d656d8af90af66a473b5396035a00f25f92686c1bca93d120"
+    }
+  }
+}

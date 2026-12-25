@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "DesertRuins",
+  "displayName": "Desert Ruins",
+  "aliases": [
+    "Desert Ruins",
+    "DesertRuins"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -286.2813415527344,
+      "maxX": 313.7186584472656,
+      "minZ": -259.5372619628906,
+      "maxZ": 340.4627380371094
+    }
+  },
+  "terrainBounds": {
+    "minX": -286.2813415527344,
+    "maxX": 313.7186584472656,
+    "minZ": -259.5372619628906,
+    "maxZ": 340.4627380371094
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 5.9576,
+    "maxHeight": 16.7856,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "fb5e31bb5977709b5500ccc7e89e7d7ca6ffcb8f9c46758f8e9759db1bca55ae"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "998a95264adb8860794e08ab7a0870a975adee6375f719e8facd7ee0f08bfebe"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "a7769c75a7c77f29381ee6dea7bb646f1222379c605aa23daa9c91684023780a"
+    }
+  }
+}

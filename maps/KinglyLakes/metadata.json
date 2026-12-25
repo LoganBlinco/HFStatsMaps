@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "KinglyLakes",
+  "displayName": "Kingly Lakes",
+  "aliases": [
+    "Kingly Lakes",
+    "KinglyLakes"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -323.0,
+      "maxX": 277.0,
+      "minZ": -290.0,
+      "maxZ": 310.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -323.0,
+    "maxX": 277.0,
+    "minZ": -290.0,
+    "maxZ": 310.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 31.8623,
+    "maxHeight": 51.9319,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a702ec39461f0bdfd3ed3954040fb3a2c7e3922a5c9caac999c1ad08562357b6"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "ef3eed2d2ec5d5fc156e9d6870864ce9d7cd136a286a84da038b3c94fcac778c"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "856f61fd3a313efd704c663d66c0d5237a88869493effcc82a559d68d887ae04"
+    }
+  }
+}

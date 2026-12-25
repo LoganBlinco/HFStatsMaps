@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Ticonderoga",
+  "displayName": "Ticonderoga",
+  "aliases": [
+    "Ticonderoga"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -449.9719772338867,
+      "maxX": 450.0280227661133,
+      "minZ": -449.9260015487671,
+      "maxZ": 450.0739984512329
+    }
+  },
+  "terrainBounds": {
+    "minX": -449.9719772338867,
+    "maxX": 450.0280227661133,
+    "minZ": -449.9260015487671,
+    "maxZ": 450.0739984512329
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -7.3389,
+    "maxHeight": 35.0343,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "068ba211589ac137d073de61ea47744d5721e45935c435a1d214a0a30798050f"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d92f440d8881c0dce6c60c45e569f8852aa51c1c7f5549e669b4d7805822a8e1"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "f1079e711aa807675602d857df6391ba3ff8b0bab1e86c4784f23932177086d8"
+    }
+  }
+}

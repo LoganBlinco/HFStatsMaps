@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "AlUddinRuins",
+  "displayName": "Al Uddin Ruins",
+  "aliases": [
+    "Al Uddin Ruins",
+    "AlUddinRuins"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -614.0,
+      "maxX": 636.0,
+      "minZ": -646.0,
+      "maxZ": 604.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -614.0,
+    "maxX": 636.0,
+    "minZ": -646.0,
+    "maxZ": 604.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 4.6686,
+    "maxHeight": 83.427,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a0536c9bee142a1c0e0f24ff3aa2fdcf1fc6dea61f965f402e5b1f820096d13d"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "8e95cde741fc9a225d241199fa562acc3c4c67575c17cc50631eba63f9a90d68"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "24dc23b0283b6a09bba1c0cafe8c4fa8bf1e3f30f0897e3b9f51ca42373950a6"
+    }
+  }
+}

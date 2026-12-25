@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Antiquity",
+  "displayName": "Antiquity",
+  "aliases": [
+    "Antiquity"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -360.0,
+      "maxX": 340.0,
+      "minZ": -306.0,
+      "maxZ": 394.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -360.0,
+    "maxX": 340.0,
+    "minZ": -306.0,
+    "maxZ": 394.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -4.8,
+    "maxHeight": 17.2,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a7c33078f8bb56472d65862fd5530fe8bedd3336dffadddafc4253a07052a56a"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "279fdaea52e06dc2b726abae1706fc65070e69cfd5d6834f3430072348c72735"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "87906221a571795edb8d9c76917cef71f6dc91a2e75047366a50c5687d8a90c6"
+    }
+  }
+}

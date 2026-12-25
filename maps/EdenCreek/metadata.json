@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "EdenCreek",
+  "displayName": "Eden Creek",
+  "aliases": [
+    "Eden Creek",
+    "EdenCreek"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -290.0,
+      "maxX": 310.0,
+      "minZ": -310.0,
+      "maxZ": 340.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -290.0,
+    "maxX": 310.0,
+    "minZ": -310.0,
+    "maxZ": 340.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 1.5565,
+    "maxHeight": 24.4644,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 1890,
+      "height": 2048,
+      "sha256": "e8eebb048edb82c71401a8a2bc0a447f48fb1f315144a29da8dc11077d832275"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 1890,
+      "height": 2048,
+      "sha256": "502dd16d8c5963df09839851c4fedc8cec581bea337c09468b2e9205722ef75e"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 354,
+      "height": 384,
+      "sha256": "f9ddc8c42a36c45eebd936fbf62d567ecccbc0aa1ce1e402a52ea4555048b62e"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Marquette",
+  "displayName": "Marquette",
+  "aliases": [
+    "Marquette"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -193.10000610351562,
+      "maxX": 156.89999389648438,
+      "minZ": -159.89999389648438,
+      "maxZ": 190.10000610351562
+    }
+  },
+  "terrainBounds": {
+    "minX": -193.10000610351562,
+    "maxX": 156.89999389648438,
+    "minZ": -159.89999389648438,
+    "maxZ": 190.10000610351562
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -5.8,
+    "maxHeight": 5.9927,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "85ff9790838ff6d4464ac752770d492f14d16f83a1b3535dc2d5577e13a6b2be"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "624658c44edb76ea38ec588a1dd86ccc8f4099eb494bed7b70b9097cf08878f1"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "11cbe21c94668a4b42f864d8cc8cf9ac28c7b6b53eedc7a3e947e7d6d2678bda"
+    }
+  }
+}

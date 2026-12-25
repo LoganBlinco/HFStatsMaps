@@ -1,6 +1,483 @@
 {
   "schemaVersion": 1,
   "maps": {
+    "AlKimarPyramids": {
+      "name": "Al Kimar Pyramids",
+      "aliases": [
+        "Al Kimar Pyramids",
+        "AlKimarPyramids"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/AlKimarPyramids/metadata.json",
+      "sha256": "0de09a2e74894501cc1dcbfb79205bb1b7975a07cdc3222929c2844217eda304"
+    },
+    "AlUddinRuins": {
+      "name": "Al Uddin Ruins",
+      "aliases": [
+        "Al Uddin Ruins",
+        "AlUddinRuins"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/AlUddinRuins/metadata.json",
+      "sha256": "2a6cf5786987a6778e114c0477d5baee97b42f1cac88336d681ebc642770c07a"
+    },
+    "Antiquity": {
+      "name": "Antiquity",
+      "aliases": [
+        "Antiquity"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Antiquity/metadata.json",
+      "sha256": "489cf664a0b903fecde040a183f4b6ced851402051d4eec3d2e3920dea7f072d"
+    },
+    "Archipelago": {
+      "name": "Archipelago",
+      "aliases": [
+        "Archipelago"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Archipelago/metadata.json",
+      "sha256": "409f73fae0b7408bde4e7cd411319de8d63503ce29463267d9c027114e82ef2c"
+    },
+    "ArendanRiver": {
+      "name": "Arendan River",
+      "aliases": [
+        "Arendan River",
+        "ArendanRiver"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/ArendanRiver/metadata.json",
+      "sha256": "fa32f78df35566efb2cfba082b32dae09d1d587e57ac7192def6826bb89064d8"
+    },
+    "Aspern": {
+      "name": "Aspern",
+      "aliases": [
+        "Aspern"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Aspern/metadata.json",
+      "sha256": "710804c48059228bc4ff33b3efc952b022205acce58f23c66d176b8243c03847"
+    },
+    "AunbyValley": {
+      "name": "Aunby Valley",
+      "aliases": [
+        "Aunby Valley",
+        "AunbyValley"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/AunbyValley/metadata.json",
+      "sha256": "60985d10ad3855a4c3a507c464ab72e70fcc3b01ca79b1604075022c10761458"
+    },
+    "AutumnWatch": {
+      "name": "Autumn Watch",
+      "aliases": [
+        "Autumn Watch",
+        "AutumnWatch"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/AutumnWatch/metadata.json",
+      "sha256": "d980d12cc9bf47be740a0bad84671ea0dfc71e4a54bac5a097c40ed1ae3f98e7"
+    },
+    "Avignon": {
+      "name": "Avignon",
+      "aliases": [
+        "Avignon"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Avignon/metadata.json",
+      "sha256": "03af6837bbae0a1d0760579b3666e95ef51db8bcb44f3fa7b2effd1a5b2a4792"
+    },
+    "Azure": {
+      "name": "Azure",
+      "aliases": [
+        "Azure"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Azure/metadata.json",
+      "sha256": "7ef917048533ae757f1fc16f8fd58c1f639ab50df483f6c124ae100b2350511b"
+    },
+    "BalamorBay": {
+      "name": "Balamor Bay",
+      "aliases": [
+        "Balamor Bay",
+        "BalamorBay"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BalamorBay/metadata.json",
+      "sha256": "acabfe0e132f9651b4e7819913668edc7a7c83f2142a15bb3f071e8caaba3876"
+    },
+    "BerktonGreen": {
+      "name": "Berkton Green",
+      "aliases": [
+        "Berkton Green",
+        "BerktonGreen"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BerktonGreen/metadata.json",
+      "sha256": "0aca6b73a73f5dad15c77e03f7be5fed2e57a08d71857216e03c05435f37ffe4"
+    },
+    "BlackForest": {
+      "name": "Black Forest",
+      "aliases": [
+        "Black Forest",
+        "BlackForest"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BlackForest/metadata.json",
+      "sha256": "f90e7b1ea70697cef8dd55fafa8ea654f763dff6b5ef2ccfaa7a8b843567b005"
+    },
+    "BlackWatchRock": {
+      "name": "Black Watch Rock",
+      "aliases": [
+        "Black Watch Rock",
+        "BlackWatchRock"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BlackWatchRock/metadata.json",
+      "sha256": "e90335dae47b0d73eed8c1d8f32d812e917af01510c801e1dde12901248c005e"
+    },
+    "BlackthornKeep": {
+      "name": "Blackthorn Keep",
+      "aliases": [
+        "Blackthorn Keep",
+        "BlackthornKeep"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BlackthornKeep/metadata.json",
+      "sha256": "cda344cfd8fcf80cf4061ad26f33bac454236c4955caf139bb090c7bb11a1037"
+    },
+    "BonnieCrags": {
+      "name": "Bonnie Crags",
+      "aliases": [
+        "Bonnie Crags",
+        "BonnieCrags"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BonnieCrags/metadata.json",
+      "sha256": "177ba559194e7820f071a4ce06daac5b847f4cd32e0846873dfaf7ad8aa0c8d7"
+    },
+    "Boston": {
+      "name": "Boston",
+      "aliases": [
+        "Boston"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Boston/metadata.json",
+      "sha256": "51d11469b1171600fe55c1ebf4e8e2491c83f1a11e8513ad47e204eed7dc9cba"
+    },
+    "BrooklynHeights": {
+      "name": "Brooklyn Heights",
+      "aliases": [
+        "Brooklyn Heights",
+        "BrooklynHeights"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BrooklynHeights/metadata.json",
+      "sha256": "4485ea72f8b82b6129ea5c177b76c46853b51444b2cfda76ff8a7cffe6e097ed"
+    },
+    "BucklandBanks": {
+      "name": "Buckland Banks",
+      "aliases": [
+        "Buckland Banks",
+        "BucklandBanks"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BucklandBanks/metadata.json",
+      "sha256": "197f546c26149ccad770e99d32335dbe91959ebb878e382fbe22c209b5f105a3"
+    },
+    "BunkerHill": {
+      "name": "Bunker Hill",
+      "aliases": [
+        "Bunker Hill",
+        "BunkerHill"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/BunkerHill/metadata.json",
+      "sha256": "7e182249209aabce74f3c2b749d919318d36fa77ef56b77d40dffb8740e60b7f"
+    },
+    "ButchersBay": {
+      "name": "Butchers Bay",
+      "aliases": [
+        "Butchers Bay",
+        "ButchersBay"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/ButchersBay/metadata.json",
+      "sha256": "c4ec833f33e5a9e433d5f1f9bba42d7d0a5ecdb3fbc063d55b9f7e32ad059837"
+    },
+    "Camden": {
+      "name": "Camden",
+      "aliases": [
+        "Camden"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Camden/metadata.json",
+      "sha256": "f05c1b1507418af442823fdfffcef538eb32f70577c368324ca611e0f93e0f31"
+    },
+    "CampSalamanca": {
+      "name": "Camp Salamanca",
+      "aliases": [
+        "Camp Salamanca",
+        "CampSalamanca"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/CampSalamanca/metadata.json",
+      "sha256": "db622a8e1aac00bb230d730e667c22a51b52544a68e5b42c7d741b5934ab756b"
+    },
+    "Canyon": {
+      "name": "Canyon",
+      "aliases": [
+        "Canyon"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Canyon/metadata.json",
+      "sha256": "3342ffab10eb54bd1a4cfa6d8dc013e75fd13ca46bae88d66b3436b50e0794c8"
+    },
+    "Caribbean": {
+      "name": "Caribbean",
+      "aliases": [
+        "Caribbean"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Caribbean/metadata.json",
+      "sha256": "c479d769e386bc774fa29885bb485db5ab7cd4f5b01ccdafbbbb3ada84382164"
+    },
+    "CastleArena": {
+      "name": "Castle Arena",
+      "aliases": [
+        "Castle Arena",
+        "CastleArena"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/CastleArena/metadata.json",
+      "sha256": "4aa23ac6d6a6b1733e1f98f9887fdc13743f04bc41ae79c40eaa168524c33548"
+    },
+    "Causeways": {
+      "name": "Causeways",
+      "aliases": [
+        "Causeways"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Causeways/metadata.json",
+      "sha256": "21939c5539fdcd4906ac0bb6c65c29c669467dc0a1659936b64d2a86a322a57e"
+    },
+    "ChampsdAmbre": {
+      "name": "Champs d'Ambre",
+      "aliases": [
+        "Champs d'Ambre",
+        "ChampsdAmbre"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/ChampsdAmbre/metadata.json",
+      "sha256": "dcd0c899d4dd726b8b0618e49246dfa84080e3976fa8db175df42270e823b805"
+    },
+    "Charleville": {
+      "name": "Charleville",
+      "aliases": [
+        "Charleville"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Charleville/metadata.json",
+      "sha256": "329ef69b6d5cdb707b3fb01b8898cac78cf42803577dc37d2699d6d542cdd894"
+    },
+    "CharredTides": {
+      "name": "Charred Tides",
+      "aliases": [
+        "Charred Tides",
+        "CharredTides"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/CharredTides/metadata.json",
+      "sha256": "6b8df1a1ea4b31f99c9d454feadf51118c2cd9785d60ec188879dfb0955e5477"
+    },
+    "Convoy": {
+      "name": "Convoy",
+      "aliases": [
+        "Convoy"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Convoy/metadata.json",
+      "sha256": "71d5acae571ecd7e3f3deea3055095b25a645e7da1eaacfcaa75dd530d554688"
+    },
+    "CopperValley": {
+      "name": "Copper Valley",
+      "aliases": [
+        "Copper Valley",
+        "CopperValley"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/CopperValley/metadata.json",
+      "sha256": "b8e442dfab40d8ce7e5c0079f86e720a92ca2051fc9991e80f36778724342fdb"
+    },
+    "CoralAtoll": {
+      "name": "Coral Atoll",
+      "aliases": [
+        "Coral Atoll",
+        "CoralAtoll"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/CoralAtoll/metadata.json",
+      "sha256": "38c1b39062020a2513f67d6807450a7d015ff11a1ca3fa12a5568a5bceb82ae6"
+    },
+    "CostaRelitto": {
+      "name": "Costa Relitto",
+      "aliases": [
+        "Costa Relitto",
+        "CostaRelitto"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/CostaRelitto/metadata.json",
+      "sha256": "1345b8e1ba75ae66268f9a57bc6e457c8e897de4b77db72793342c99b4b2ef5a"
+    },
+    "Countryside": {
+      "name": "Countryside",
+      "aliases": [
+        "Countryside"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Countryside/metadata.json",
+      "sha256": "c847cb43d54c37166a30ef688bd5524ee6fbaa98b1dd487977e7b3b70c7f05df"
+    },
     "CrossHills": {
       "name": "Cross Hills",
       "aliases": [
@@ -13,7 +490,170 @@
         "thumbnail"
       ],
       "metadata": "maps/CrossHills/metadata.json",
-      "sha256": "0e696c2dc4af7147a103e4ca1d66e06349ccb2ffc957b90bfa92773a32d68ed4"
+      "sha256": "3a2345d9a43b1e225df3aa92f04ae960957a6c45333837e3ec0bb5b71955c22c"
+    },
+    "Crossroads": {
+      "name": "Crossroads",
+      "aliases": [
+        "Crossroads"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Crossroads/metadata.json",
+      "sha256": "8970dbc5131b44435d1cccb8a4abac814011ba9f149cee85f173335afb808c32"
+    },
+    "DedborgExpanse": {
+      "name": "Dedborg Expanse",
+      "aliases": [
+        "Dedborg Expanse",
+        "DedborgExpanse"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/DedborgExpanse/metadata.json",
+      "sha256": "6a83def1108fcca2fe1d5a86fc2305a01258e8498b06c28fb29e9d89ac14b6b7"
+    },
+    "Delaware": {
+      "name": "Delaware",
+      "aliases": [
+        "Delaware"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Delaware/metadata.json",
+      "sha256": "9b687cb68af404edec769fee68cd3a97eb6ee589b193ab3ebb42e5c6d15462ce"
+    },
+    "Depot": {
+      "name": "Depot",
+      "aliases": [
+        "Depot"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Depot/metadata.json",
+      "sha256": "90fe633b19ba3245acaf21240b23e7bd69bfe0a1df96ecd6500ef4fd2c5c32b8"
+    },
+    "DesertRuins": {
+      "name": "Desert Ruins",
+      "aliases": [
+        "Desert Ruins",
+        "DesertRuins"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/DesertRuins/metadata.json",
+      "sha256": "fd33abd2a05901bd64ba4534e6fb9d1c1bb43e36cfa7da04c0a38748b10ec4ea"
+    },
+    "DomontGardens": {
+      "name": "Domont Gardens",
+      "aliases": [
+        "Domont Gardens",
+        "DomontGardens"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/DomontGardens/metadata.json",
+      "sha256": "87e8c3ad07504e8fdf5c5974c45b08c029ed7b988bfcacc923f9470d24bbd2cb"
+    },
+    "DrillGrounds": {
+      "name": "Drill Grounds",
+      "aliases": [
+        "Drill Grounds",
+        "DrillGrounds"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/DrillGrounds/metadata.json",
+      "sha256": "0b09b3ec39992ff3ed9c25d5e33c700214f3a5db9c88ced2a8bc913fc8552b04"
+    },
+    "EdenCreek": {
+      "name": "Eden Creek",
+      "aliases": [
+        "Eden Creek",
+        "EdenCreek"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/EdenCreek/metadata.json",
+      "sha256": "cf4be048208ab82be049f1d91e6767b7d926d93ec36fad5e7deac5c9f1266189"
+    },
+    "Empire": {
+      "name": "Empire",
+      "aliases": [
+        "Empire"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Empire/metadata.json",
+      "sha256": "ddccfd5e28417c493cb1a3488a6a22af3825d37141e4fc29a2486d7420c2db1a"
+    },
+    "ErnestRidge": {
+      "name": "Ernest Ridge",
+      "aliases": [
+        "Ernest Ridge",
+        "ErnestRidge"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/ErnestRidge/metadata.json",
+      "sha256": "0d788972c0d805e9f8eb75a0e3c760f8eace2b3047c636fedc4edbbde8e7303b"
+    },
+    "Estate": {
+      "name": "Estate",
+      "aliases": [
+        "Estate"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Estate/metadata.json",
+      "sha256": "084d6875febb395fc9634e5573ad739a07316792c3616f3522a40a4003edf70f"
+    },
+    "FadaStrath": {
+      "name": "Fada Strath",
+      "aliases": [
+        "Fada Strath",
+        "FadaStrath"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FadaStrath/metadata.json",
+      "sha256": "b79958806c8c3182af88fa553317b14f5c362b074057e1f91306c5a7de9ca8b0"
     },
     "FausbergForest": {
       "name": "Fausberg Forest",
@@ -27,7 +667,556 @@
         "thumbnail"
       ],
       "metadata": "maps/FausbergForest/metadata.json",
-      "sha256": "39e637144aad2275c4e2798deb9a13e457cb3534cd34cdd5e30784e8aea8e52b"
+      "sha256": "5dbb1a4fb8ff3aba30ed040cc2b893d40d2786dd522e3df84b9e55230afcfe80"
+    },
+    "FortAlFarid": {
+      "name": "Fort Al Farid",
+      "aliases": [
+        "Fort Al Farid",
+        "FortAlFarid"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortAlFarid/metadata.json",
+      "sha256": "d562ea234c133a94d39ae21a2e75818e51ef218dc6ede8b33c93bb2dbb28d48d"
+    },
+    "FortArena": {
+      "name": "Fort Arena",
+      "aliases": [
+        "Fort Arena",
+        "FortArena"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortArena/metadata.json",
+      "sha256": "728f1cdcb9b18d1b75577cf2215505a875acde7d807828f3ea66f472faaca09d"
+    },
+    "FortChristiana": {
+      "name": "Fort Christiana",
+      "aliases": [
+        "Fort Christiana",
+        "FortChristiana"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortChristiana/metadata.json",
+      "sha256": "c7fbc891f7c886990d17ef481db09604520cc000698ad42a14432a86177814cb"
+    },
+    "FortDarial": {
+      "name": "Fort Darial",
+      "aliases": [
+        "Fort Darial",
+        "FortDarial"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortDarial/metadata.json",
+      "sha256": "4ef142c07cbb8eb1e24617b9d8b8d48ae66a88851eaceb5d51372474fa429dd6"
+    },
+    "FortImperial": {
+      "name": "Fort Imperial",
+      "aliases": [
+        "Fort Imperial",
+        "FortImperial"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortImperial/metadata.json",
+      "sha256": "9cb63c1a9a24bfbb8ce32d50af7170c0138795692e41e9b6f996cc1ab8432f3b"
+    },
+    "FortImraan": {
+      "name": "Fort Imraan",
+      "aliases": [
+        "Fort Imraan",
+        "FortImraan"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortImraan/metadata.json",
+      "sha256": "95584b8fe8fdc0d7e5eb03f9cf780572a13b95e138b9a5b62c95ba9719b3397f"
+    },
+    "FortPierre": {
+      "name": "Fort Pierre",
+      "aliases": [
+        "Fort Pierre",
+        "FortPierre"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortPierre/metadata.json",
+      "sha256": "7b9c4935dfe0176523491ef129f24b8991217605ee18c9214dad4bcbe992bf23"
+    },
+    "FortSalettes": {
+      "name": "Fort Salettes",
+      "aliases": [
+        "Fort Salettes",
+        "FortSalettes"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortSalettes/metadata.json",
+      "sha256": "884b5088cf847fde27b264ffb86f346a513e7bf880a6582856cbfb283975de64"
+    },
+    "FortSchwarz": {
+      "name": "Fort Schwarz",
+      "aliases": [
+        "Fort Schwarz",
+        "FortSchwarz"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortSchwarz/metadata.json",
+      "sha256": "a3b9de6a52e50284f239c76a9c6eddb647f15093f36e5d174d9d6f484496a54c"
+    },
+    "FortSlott": {
+      "name": "Fort Slott",
+      "aliases": [
+        "Fort Slott",
+        "FortSlott"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortSlott/metadata.json",
+      "sha256": "226f4bd5009faaebac541a0cdd9fdc920dd74019c3814d54a566888af0dd2f1d"
+    },
+    "FortWilly": {
+      "name": "Fort Willy",
+      "aliases": [
+        "Fort Willy",
+        "FortWilly"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortWilly/metadata.json",
+      "sha256": "0900a2aad200b90fd57123e724f73d8d3402f63a7c7fd88a2c396e9cd20377d9"
+    },
+    "FortWinston": {
+      "name": "Fort Winston",
+      "aliases": [
+        "Fort Winston",
+        "FortWinston"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FortWinston/metadata.json",
+      "sha256": "a535c07d21a614ca25e477b6771da95d081f3149ff060fc28120d78d6e168cf8"
+    },
+    "Foxhole": {
+      "name": "Foxhole",
+      "aliases": [
+        "Foxhole"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Foxhole/metadata.json",
+      "sha256": "137188dee2ab5e89a8523fc54f1a9f4144327a8027d3144101ac45bd149ed532"
+    },
+    "FrozenStrait": {
+      "name": "Frozen Strait",
+      "aliases": [
+        "Frozen Strait",
+        "FrozenStrait"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/FrozenStrait/metadata.json",
+      "sha256": "f972769350eb0a26cced0e923d05c83f2f5139b7a64a5bf1e14c980dd7e399b7"
+    },
+    "GarrisonArena": {
+      "name": "Garrison Arena",
+      "aliases": [
+        "Garrison Arena",
+        "GarrisonArena"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/GarrisonArena/metadata.json",
+      "sha256": "46fff8fb765cecb70f60bc23d90699adfc5270a0863f5a355655cd60c2f0deac"
+    },
+    "Glacier": {
+      "name": "Glacier",
+      "aliases": [
+        "Glacier"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Glacier/metadata.json",
+      "sha256": "bf205cbf010bf8996b30dab50f61ea1539e33af42fab6e97cbd7621d6069d0d2"
+    },
+    "HaroutiIslands": {
+      "name": "Harouti Islands",
+      "aliases": [
+        "Harouti Islands",
+        "HaroutiIslands"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/HaroutiIslands/metadata.json",
+      "sha256": "8774115afe98c2ebfc929bff6ca02b56e776d05136c1f248faa4398d5c698203"
+    },
+    "Heartmound": {
+      "name": "Heartmound",
+      "aliases": [
+        "Heartmound"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Heartmound/metadata.json",
+      "sha256": "7d8c6c6a46c47b4c26a878164fe355562e099f6c136b5fb72818ff6b3e5bac9f"
+    },
+    "Helsberg": {
+      "name": "Helsberg",
+      "aliases": [
+        "Helsberg"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Helsberg/metadata.json",
+      "sha256": "0d25b176ac5e1bb51d795a4e4c6dbb8d5e7e7865bdc61fd200e40bd805feda57"
+    },
+    "HeroesLanding": {
+      "name": "Heroes Landing",
+      "aliases": [
+        "Heroes Landing",
+        "HeroesLanding"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/HeroesLanding/metadata.json",
+      "sha256": "0d757bb89052184c1fc24209f685ce24cf96c71035766b5dde189c2a3cb936ac"
+    },
+    "Highlands": {
+      "name": "Highlands",
+      "aliases": [
+        "Highlands"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Highlands/metadata.json",
+      "sha256": "4bc85dee677b8ca85740e0030cfca0eee1f0dec2d494a45fce947e6aa9fc8315"
+    },
+    "HillsofTyrol": {
+      "name": "Hills of Tyrol",
+      "aliases": [
+        "Hills of Tyrol",
+        "HillsofTyrol"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/HillsofTyrol/metadata.json",
+      "sha256": "6899ee2fa30a2a53941c3dad2bfa9ac1e49112557835eb0fc962ee692c562b4d"
+    },
+    "HudreeMarsh": {
+      "name": "Hudree Marsh",
+      "aliases": [
+        "Hudree Marsh",
+        "HudreeMarsh"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/HudreeMarsh/metadata.json",
+      "sha256": "1a81c8b42e8456a2c8f7d4c0db9e4d421e9cab5163b0666d42535d177b1b2e2f"
+    },
+    "IslasDeRatas": {
+      "name": "Islas De Ratas",
+      "aliases": [
+        "Islas De Ratas",
+        "IslasDeRatas"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/IslasDeRatas/metadata.json",
+      "sha256": "59e69f62a5261f5e1c619a80351d200533a69b718c29dd4cab31c8b79116c2ca"
+    },
+    "IsleofWake": {
+      "name": "Isle of Wake",
+      "aliases": [
+        "Isle of Wake",
+        "IsleofWake"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/IsleofWake/metadata.json",
+      "sha256": "44268c64f9ec45fc955e13d78928bf5743d555192e58a75b1d0462606288b9da"
+    },
+    "Junction": {
+      "name": "Junction",
+      "aliases": [
+        "Junction"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Junction/metadata.json",
+      "sha256": "56ecd1cf79d6c3a22dfe247d3a4683ab763c88b56970f3ee28d54b7cfb2aaa24"
+    },
+    "KingGeorge": {
+      "name": "King George",
+      "aliases": [
+        "King George",
+        "KingGeorge"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/KingGeorge/metadata.json",
+      "sha256": "e1cb3bf0503cd686d97af2e175846bc1857ca7230f1466a0369c4b4acf9f95f8"
+    },
+    "KinglyLakes": {
+      "name": "Kingly Lakes",
+      "aliases": [
+        "Kingly Lakes",
+        "KinglyLakes"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/KinglyLakes/metadata.json",
+      "sha256": "c546788efce8897e3ffcdfa3d600785a2f080a9ea33c7eb6c2f9f5a1499d4e90"
+    },
+    "KingsmanBay": {
+      "name": "Kingsman Bay",
+      "aliases": [
+        "Kingsman Bay",
+        "KingsmanBay"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/KingsmanBay/metadata.json",
+      "sha256": "97f470b0b8032145a9a17ee18a98a3a1f7fcf5b298d10ed828531ae21a2de384"
+    },
+    "LamarshFen": {
+      "name": "Lamarsh Fen",
+      "aliases": [
+        "Lamarsh Fen",
+        "LamarshFen"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/LamarshFen/metadata.json",
+      "sha256": "479df97f69e45bc04fafb4f89f160b20087a67e6bc7b6ea741db73b329b644cb"
+    },
+    "Lexington": {
+      "name": "Lexington",
+      "aliases": [
+        "Lexington"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Lexington/metadata.json",
+      "sha256": "429880071fd98e55c32eac2b5ae102d5c99d3f106d90379632a4ed4bf49db447"
+    },
+    "Linburg": {
+      "name": "Linburg",
+      "aliases": [
+        "Linburg"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Linburg/metadata.json",
+      "sha256": "01b817dd3ace9c8c6119276cec1290c1dd521423b8144216d6a512dafffb2d3f"
+    },
+    "Lindisfarne": {
+      "name": "Lindisfarne",
+      "aliases": [
+        "Lindisfarne"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Lindisfarne/metadata.json",
+      "sha256": "920d701097b32762a7d168c861fdfadd87ce7af59cb512338cfacc93b643298a"
+    },
+    "LisartValley": {
+      "name": "Lisart Valley",
+      "aliases": [
+        "Lisart Valley",
+        "LisartValley"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/LisartValley/metadata.json",
+      "sha256": "51608b761a744f6ecd9775971b65dcd5d1dec88b537ab3a10a157e86bcfe7052"
+    },
+    "LochGlen": {
+      "name": "Loch Glen",
+      "aliases": [
+        "Loch Glen",
+        "LochGlen"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/LochGlen/metadata.json",
+      "sha256": "2c26bb86cba30314514f8bc3151edb2458788f9fd3ed384851410ba2f347635a"
+    },
+    "Marquette": {
+      "name": "Marquette",
+      "aliases": [
+        "Marquette"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Marquette/metadata.json",
+      "sha256": "4099d4c4d3614d72469385607e44a8f2d96e95795cdaf925166b1bed0b62cbf7"
+    },
+    "MartelloTower": {
+      "name": "Martello Tower",
+      "aliases": [
+        "Martello Tower",
+        "MartelloTower"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/MartelloTower/metadata.json",
+      "sha256": "20d5aec90c9771409d88efa6535a72f59c2c2cefaa484f9e42adace30c59ec03"
+    },
+    "MontePilleronePass": {
+      "name": "Monte Pillerone Pass",
+      "aliases": [
+        "Monte Pillerone Pass",
+        "MontePilleronePass"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/MontePilleronePass/metadata.json",
+      "sha256": "08403856c88ad1f7c91fb57d9cdb6e0bc388c42a558dfa8b447d2b4515e9032c"
+    },
+    "Nile": {
+      "name": "Nile",
+      "aliases": [
+        "Nile"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Nile/metadata.json",
+      "sha256": "08dfa105248a741bce6de51a43df5f1dfb6168f1078e35fc65805cea99b8d41a"
+    },
+    "NorstenGorge": {
+      "name": "Norsten Gorge",
+      "aliases": [
+        "Norsten Gorge",
+        "NorstenGorge"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/NorstenGorge/metadata.json",
+      "sha256": "bfcd1f91743cc4a523f16a739c1daf83d5c09ba9d8e86774af2d9c61782f3309"
     },
     "Oasis": {
       "name": "Oasis",
@@ -40,7 +1229,49 @@
         "thumbnail"
       ],
       "metadata": "maps/Oasis/metadata.json",
-      "sha256": "4b380825806dff069f611bf82cf00bb354e040470295752037127014caeecd0b"
+      "sha256": "3a5f7ab87ac69d6e7e9278b1c85b9dcc25869661274cb5057edca5a74ed48868"
+    },
+    "OpenWaters": {
+      "name": "Open Waters",
+      "aliases": [
+        "Open Waters",
+        "OpenWaters"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/OpenWaters/metadata.json",
+      "sha256": "ef8fc0747a8e0d06153d17c8767b3d0f008a4ea3c5b6d498e89813ec578d0546"
+    },
+    "OuterIsles": {
+      "name": "Outer Isles",
+      "aliases": [
+        "Outer Isles",
+        "OuterIsles"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/OuterIsles/metadata.json",
+      "sha256": "c2577dbcf69751e778cd31548f0e733a3ca67c0d7f229eb62a9506b2b35faa9f"
+    },
+    "OverTheTop": {
+      "name": "Over The Top",
+      "aliases": [
+        "Over The Top",
+        "OverTheTop"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/OverTheTop/metadata.json",
+      "sha256": "021fc2197e08c48cc5f6550aaca2fca2d25600fb5d8a29c6ebabe188cb7fb4ba"
     },
     "PalisadeArena": {
       "name": "Palisade Arena",
@@ -54,7 +1285,49 @@
         "thumbnail"
       ],
       "metadata": "maps/PalisadeArena/metadata.json",
-      "sha256": "e109eca0b6d17576e2592da95a04bdf6c9338145c2429b527d4634e6f3e9a69f"
+      "sha256": "d2304f425df8a76a7f3346cb5c0b54a288bbabf59083bf4e2b6d8c8ad6f21a89"
+    },
+    "PatriotFarm": {
+      "name": "Patriot Farm",
+      "aliases": [
+        "Patriot Farm",
+        "PatriotFarm"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/PatriotFarm/metadata.json",
+      "sha256": "f5ef09ff017b3ba4cdac7e069676dd1c9a69747a94550f825f96414b00b9c47d"
+    },
+    "PinefieldMarsh": {
+      "name": "Pinefield Marsh",
+      "aliases": [
+        "Pinefield Marsh",
+        "PinefieldMarsh"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/PinefieldMarsh/metadata.json",
+      "sha256": "c6540cc61581bd87ec42909f5549d2a44e6865600e61161a17868b56189c1b71"
+    },
+    "PirateCove": {
+      "name": "Pirate Cove",
+      "aliases": [
+        "Pirate Cove",
+        "PirateCove"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/PirateCove/metadata.json",
+      "sha256": "465675d9c5a0562266db6455b7e038b28f12c846bcee53c6eb7378c8e5219a69"
     },
     "PolarWoods": {
       "name": "Polar Woods",
@@ -68,7 +1341,375 @@
         "thumbnail"
       ],
       "metadata": "maps/PolarWoods/metadata.json",
-      "sha256": "624ea45e9ccf9e2231e5eae86fa88f0f22da4422be49017f75bc2c37392c3034"
+      "sha256": "d601005545fa8a6fa09c8be99e8a9453697aff1f462b0882f39f12577bb9bb52"
+    },
+    "PortLeMerc": {
+      "name": "Port LeMerc",
+      "aliases": [
+        "Port LeMerc",
+        "PortLeMerc"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/PortLeMerc/metadata.json",
+      "sha256": "f0cf9f79083452302eaf5608e35e014b7e432447e36a64f67048ceff16ae8289"
+    },
+    "PortNile": {
+      "name": "Port Nile",
+      "aliases": [
+        "Port Nile",
+        "PortNile"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/PortNile/metadata.json",
+      "sha256": "721314352e7369d76a008c0b199168c8967235ae9645f148642fda3d0e7d3500"
+    },
+    "RaidersPassage": {
+      "name": "Raiders Passage",
+      "aliases": [
+        "Raiders Passage",
+        "RaidersPassage"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/RaidersPassage/metadata.json",
+      "sha256": "c466d2c03f3c5d03e31ec0cde36568810ed52245e5dbb62b84fc396a5d656037"
+    },
+    "Ravenstone": {
+      "name": "Ravenstone",
+      "aliases": [
+        "Ravenstone"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Ravenstone/metadata.json",
+      "sha256": "5a826d65e3d32c77f79aaeff2de6f8be363d7d68075ff97b585b75d0876d73ed"
+    },
+    "RedTides": {
+      "name": "Red Tides",
+      "aliases": [
+        "Red Tides",
+        "RedTides"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/RedTides/metadata.json",
+      "sha256": "3cf69c7b7bb182e9b7378cc75904d8f1fcb78a3431e589933dd8b2f0cb8f23b4"
+    },
+    "Requiem": {
+      "name": "Requiem",
+      "aliases": [
+        "Requiem"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Requiem/metadata.json",
+      "sha256": "76b9d224c40c2e0c926db4ea50244b85961ad97a75313eb81b889e4ec1656207"
+    },
+    "RyhallVale": {
+      "name": "Ryhall Vale",
+      "aliases": [
+        "Ryhall Vale",
+        "RyhallVale"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/RyhallVale/metadata.json",
+      "sha256": "a0cdf7211d65d45a1407b543033f3039114f8f502bbb49be2af66141fdb76747"
+    },
+    "SacredArena": {
+      "name": "Sacred Arena",
+      "aliases": [
+        "Sacred Arena",
+        "SacredArena"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/SacredArena/metadata.json",
+      "sha256": "2c98d24b3469381a350294e7d1a6072d63265874dbe396e58c2678e9071dbefb"
+    },
+    "SacredValley": {
+      "name": "Sacred Valley",
+      "aliases": [
+        "Sacred Valley",
+        "SacredValley"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/SacredValley/metadata.json",
+      "sha256": "21f29f92a0bd67d2fedad16fbf29b71641a93dc5dfc0bbd346e6031b9163addf"
+    },
+    "Sacrifice": {
+      "name": "Sacrifice",
+      "aliases": [
+        "Sacrifice"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Sacrifice/metadata.json",
+      "sha256": "652ff80765837510894e168fa91f16025796d03e3d7239a4fe154beb02eeafbd"
+    },
+    "Saratoga": {
+      "name": "Saratoga",
+      "aliases": [
+        "Saratoga"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Saratoga/metadata.json",
+      "sha256": "fc08f1b735f3070e82687ff8deb512a65dbe5471c434b95903065ced1e11a109"
+    },
+    "Sharpton": {
+      "name": "Sharpton",
+      "aliases": [
+        "Sharpton"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Sharpton/metadata.json",
+      "sha256": "f602ce95265a3ca0d23a3b156e268a85829b4daaeb6670b17aa77e077308c2c7"
+    },
+    "SouthSeaCastle": {
+      "name": "South Sea Castle",
+      "aliases": [
+        "South Sea Castle",
+        "SouthSeaCastle"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/SouthSeaCastle/metadata.json",
+      "sha256": "0538e1d5e598cad70bb2813fece16f0a74664ab48560ceedd5b7c3f9003644c0"
+    },
+    "SpanishFarm": {
+      "name": "Spanish Farm",
+      "aliases": [
+        "Spanish Farm",
+        "SpanishFarm"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/SpanishFarm/metadata.json",
+      "sha256": "c469be7cd4f140144b102ce4cc27f1734e2b895510a9bc3612d6725729a5b618"
+    },
+    "StPeters": {
+      "name": "St Peters",
+      "aliases": [
+        "St Peters",
+        "StPeters"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/StPeters/metadata.json",
+      "sha256": "e1b485c810d2aa6c26dbf1a8b36e989e0f4547697737f58d60d63f6e47f3134f"
+    },
+    "Stalemate": {
+      "name": "Stalemate",
+      "aliases": [
+        "Stalemate"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Stalemate/metadata.json",
+      "sha256": "bb40a4d419b5f557e4c6849eecdfa2cc65cc0f795e8b3d78e50c27195e7d8aeb"
+    },
+    "TahirDesert": {
+      "name": "Tahir Desert",
+      "aliases": [
+        "Tahir Desert",
+        "TahirDesert"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/TahirDesert/metadata.json",
+      "sha256": "a72e94ee72f756be1e8794890c30815849a119e2a58f80137e9e171a59d2fc84"
+    },
+    "TeacsaIsle": {
+      "name": "Teacsa Isle",
+      "aliases": [
+        "Teacsa Isle",
+        "TeacsaIsle"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/TeacsaIsle/metadata.json",
+      "sha256": "f723f4beb119b95290b46f0acaf3f5c1b5cca48e75058208775fed35dad98917"
+    },
+    "Ticonderoga": {
+      "name": "Ticonderoga",
+      "aliases": [
+        "Ticonderoga"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Ticonderoga/metadata.json",
+      "sha256": "52bf92961ad0fba184a50156139b12061ec1605aa0d79ed45d823f3834ad30eb"
+    },
+    "Tropics": {
+      "name": "Tropics",
+      "aliases": [
+        "Tropics"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Tropics/metadata.json",
+      "sha256": "d8c787334c4bafe4d23decce04c438dc804b251842ab95cf1fe2112f4a6741c7"
+    },
+    "VanoiseHeights": {
+      "name": "Vanoise Heights",
+      "aliases": [
+        "Vanoise Heights",
+        "VanoiseHeights"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/VanoiseHeights/metadata.json",
+      "sha256": "35cba4ca1b3e3539ba09ec3eeef3646762f46fb8671342ca392f186e5812ffa6"
+    },
+    "VesteOsttrutz": {
+      "name": "Veste Osttrutz",
+      "aliases": [
+        "Veste Osttrutz",
+        "VesteOsttrutz"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/VesteOsttrutz/metadata.json",
+      "sha256": "6d676660a12afb25efe338ee2aca2f5450b9b58669dbc5a40c1ce1712c811809"
+    },
+    "Vestiges": {
+      "name": "Vestiges",
+      "aliases": [
+        "Vestiges"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Vestiges/metadata.json",
+      "sha256": "029b14926e8a26b6a8daacec011c6d2573e66c55321273e3f4a8706bf65abe88"
+    },
+    "Wasteland": {
+      "name": "Wasteland",
+      "aliases": [
+        "Wasteland"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/Wasteland/metadata.json",
+      "sha256": "7477a597f2463a14c6a4c7bcf39187423a83382aee148f1438af36008187e6e9"
+    },
+    "WatchtowerArena": {
+      "name": "Watchtower Arena",
+      "aliases": [
+        "Watchtower Arena",
+        "WatchtowerArena"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/WatchtowerArena/metadata.json",
+      "sha256": "ed65950a744c59752f356aa90f3fd58ce970745add73a344c2ec0ee89434fe8f"
+    },
+    "WestmillBrook": {
+      "name": "Westmill Brook",
+      "aliases": [
+        "Westmill Brook",
+        "WestmillBrook"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/WestmillBrook/metadata.json",
+      "sha256": "cdc5c1f334235e6cf2a4e401333337ea07e7ac1501ba07e97607f0aac385bccb"
+    },
+    "WinterFjords": {
+      "name": "Winter Fjords",
+      "aliases": [
+        "Winter Fjords",
+        "WinterFjords"
+      ],
+      "views": [
+        "satellite",
+        "tactical",
+        "thumbnail"
+      ],
+      "metadata": "maps/WinterFjords/metadata.json",
+      "sha256": "bd29d77ec105c393ce2df75c27b4ec5b65167c6835a4e307244e2ba7afdf7c7e"
     }
   }
 }

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FadaStrath",
+  "displayName": "Fada Strath",
+  "aliases": [
+    "Fada Strath",
+    "FadaStrath"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -337.11609268188477,
+      "maxX": 362.88390731811523,
+      "minZ": -357.37596893310547,
+      "maxZ": 342.62403106689453
+    }
+  },
+  "terrainBounds": {
+    "minX": -337.11609268188477,
+    "maxX": 362.88390731811523,
+    "minZ": -357.37596893310547,
+    "maxZ": 342.62403106689453
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 15.3902,
+    "maxHeight": 116.2509,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a3b556c5136f046149ac5a7098c0da02785dc31c1030d3892ffc59146b8ce40a"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "dae9b5767c239816227d06280ee3045efbb12054d77417fa098083bd4a0eec72"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "d224638683dc7f4a0727cf4d1cc764bdc66f0e029ed4af01b32ab059ea92803f"
+    }
+  }
+}

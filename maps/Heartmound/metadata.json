@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Heartmound",
+  "displayName": "Heartmound",
+  "aliases": [
+    "Heartmound"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -231.0,
+      "maxX": 269.0,
+      "minZ": -216.0,
+      "maxZ": 334.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -231.0,
+    "maxX": 269.0,
+    "minZ": -216.0,
+    "maxZ": 334.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -13.2963,
+    "maxHeight": 10.6187,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 1862,
+      "height": 2048,
+      "sha256": "ace7c3e85a83d15542574bdd87d7050a0c91b0933cd7a1e93ed66b637e91abef"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 1862,
+      "height": 2048,
+      "sha256": "bfa033a9fec5e1f7e83b2cc9c7f93a9ae8f47e531f56a2708752e16f27e671b4"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 349,
+      "height": 384,
+      "sha256": "68d68ff77ce2045da04e21d103157fb006b49c871b093fd81b709dd6247c8b48"
+    }
+  }
+}

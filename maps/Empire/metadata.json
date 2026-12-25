@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Empire",
+  "displayName": "Empire",
+  "aliases": [
+    "Empire"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -440.7526397705078,
+      "maxX": 259.2473602294922,
+      "minZ": -459.48491287231445,
+      "maxZ": 240.51508712768555
+    }
+  },
+  "terrainBounds": {
+    "minX": -440.7526397705078,
+    "maxX": 259.2473602294922,
+    "minZ": -459.48491287231445,
+    "maxZ": 240.51508712768555
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -0.749,
+    "maxHeight": 11.0804,
+    "contourInterval": 0.5,
+    "majorContourInterval": 2.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "995e0e92673ad22fc6c91e53d0d4493826ea00571991cb5dab2f18625db94d27"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "46371c9fe5656d39bcb439faca9e27177fd2aba2c8e14626e4fda47127c9671f"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "bc8765fb21b10a792c8fec4f0118adcb317b4c96ae1b0168601960535ff8f362"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "PortNile",
+  "displayName": "Port Nile",
+  "aliases": [
+    "Port Nile",
+    "PortNile"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -256.0,
+      "maxX": 244.0,
+      "minZ": -244.0,
+      "maxZ": 256.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -256.0,
+    "maxX": 244.0,
+    "minZ": -244.0,
+    "maxZ": 256.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -44.6538,
+    "maxHeight": 38.115,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "4ef5524cf7fc5a9ee64fade056f73d9206752cd155b57462aeebf1c5081d8be6"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a0c97cf276cf6ef4eec16f856ed3f8431391d652fb97bf200246f657780f32c2"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "5017897eafada6a8aa547e325e7cfc73983b2a650ff48e7e577f4cd647d8b476"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Causeways",
+  "displayName": "Causeways",
+  "aliases": [
+    "Causeways"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -547.2040252685547,
+      "maxX": 452.7959747314453,
+      "minZ": -463.408203125,
+      "maxZ": 536.591796875
+    }
+  },
+  "terrainBounds": {
+    "minX": -547.2040252685547,
+    "maxX": 452.7959747314453,
+    "minZ": -463.408203125,
+    "maxZ": 536.591796875
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 76.1829,
+    "maxHeight": 140.844,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d101156b1844a689cf70e97a84671507cabe8fb414e9dfcafec583fac21ed914"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "50462e26cdb8e0fa45a17822522318d87ebd48aa5fa5fda26a08405296a3b192"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "d0af2212ba8acdfbf7cc10760acf0642feca50ce8246ec3ee9b0c4d1f4010c27"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BucklandBanks",
+  "displayName": "Buckland Banks",
+  "aliases": [
+    "Buckland Banks",
+    "BucklandBanks"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -276.0,
+      "maxX": 324.0,
+      "minZ": -302.0,
+      "maxZ": 298.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -276.0,
+    "maxX": 324.0,
+    "minZ": -302.0,
+    "maxZ": 298.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -6.002,
+    "maxHeight": 37.0298,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "97debf4163d3be8ba622be59e9b94b3502f8514f5d95fcacd7450726852b28a2"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "17b2684d371b09a1186226c15872079f96ebedda92b673adfac8e865ebc17e95"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "2dbd63a8eec25962e2d4190bc5beb6fdce5a0d00659914deefad3cfb83d5fcae"
+    }
+  }
+}

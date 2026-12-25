@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "OuterIsles",
+  "displayName": "Outer Isles",
+  "aliases": [
+    "Outer Isles",
+    "OuterIsles"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -661.0,
+      "maxX": 839.0,
+      "minZ": -832.0,
+      "maxZ": 668.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -661.0,
+    "maxX": 839.0,
+    "minZ": -832.0,
+    "maxZ": 668.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -14.9979,
+    "maxHeight": 14.9234,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d0ca071179f225b39133769ccb9d9df426cb7af407eabc45e329501bc199e54a"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a6d94570be1a9ff7cf3832b32cd24624d81c1c42d939ecd0e0a5e405f04b1948"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "f0a268af60a71d2bffa6e7f16f8685f3cb1de5108e20299a28b5cab08954803d"
+    }
+  }
+}

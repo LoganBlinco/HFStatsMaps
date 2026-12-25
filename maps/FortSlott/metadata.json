@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortSlott",
+  "displayName": "Fort Slott",
+  "aliases": [
+    "Fort Slott",
+    "FortSlott"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -500.0,
+      "maxX": 500.0,
+      "minZ": -500.0,
+      "maxZ": 500.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -500.0,
+    "maxX": 500.0,
+    "minZ": -500.0,
+    "maxZ": 500.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -60.0,
+    "maxHeight": 23.3913,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "cdb4af4f2d0679cbaf56b0fa788893cc31873818cabeeb7d85867e53161d128f"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "fbd9c967a8049d4c24db552a61e70b04fb38f5e2bc4cf0323f5008dff884889b"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "1f4e79c0bfbeaeb16aef0eca3dc26c9511dc9a1362686f75d4f46677fbae692e"
+    }
+  }
+}

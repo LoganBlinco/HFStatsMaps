@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "RaidersPassage",
+  "displayName": "Raiders Passage",
+  "aliases": [
+    "Raiders Passage",
+    "RaidersPassage"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -832.0,
+      "maxX": 868.0,
+      "minZ": -768.567138671875,
+      "maxZ": 931.432861328125
+    }
+  },
+  "terrainBounds": {
+    "minX": -832.0,
+    "maxX": 868.0,
+    "minZ": -768.567138671875,
+    "maxZ": 931.432861328125
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -53.3429,
+    "maxHeight": 26.6745,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "3d33807c27f682e7edc44075f3c5d4d1a2c8d67e3aa137e6bfe8b61e7d7252da"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "ecc84222cfd1387f8381707c2b53002f6c8fa0b63b2e76a6fc4bce74819d07b6"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "fecdfb814db50b8625d4f7cefc4df59108a81c96e00046e0171c55d311545d67"
+    }
+  }
+}

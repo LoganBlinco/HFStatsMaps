@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Tropics",
+  "displayName": "Tropics",
+  "aliases": [
+    "Tropics"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -250.1767349243164,
+      "maxX": 549.8232650756836,
+      "minZ": -250.05758666992188,
+      "maxZ": 549.9424133300781
+    }
+  },
+  "terrainBounds": {
+    "minX": -250.1767349243164,
+    "maxX": 549.8232650756836,
+    "minZ": -250.05758666992188,
+    "maxZ": 549.9424133300781
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -8.9977,
+    "maxHeight": 7.8435,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "ad2706ca8085eababb0671df5918d3b2884ac205ffe314c0c47a0365cf84fb22"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "700a707c583da397ecc18e0d5322ee83734c3e5315cfa5b3a2e996722edeaf69"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "9c89bd8d7657aef36cbdbb3ba7a92f111477894aee0ff0fe8f1e603f249b41be"
+    }
+  }
+}

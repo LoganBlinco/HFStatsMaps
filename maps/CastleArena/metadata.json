@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "CastleArena",
+  "displayName": "Castle Arena",
+  "aliases": [
+    "Castle Arena",
+    "CastleArena"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -550.0,
+      "maxX": 450.0,
+      "minZ": -388.0,
+      "maxZ": 612.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -550.0,
+    "maxX": 450.0,
+    "minZ": -388.0,
+    "maxZ": 612.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0,
+    "maxHeight": 59.1467,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "a8154da9d18ea7dc79f5b85b27c93da8c33bad3492d5f31314e119c984bba9be"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "b6ddffc4888f31e85bafb01d48de9af1511ab566fb6cd1f98526973ba2960025"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "be2b2afb18697b3b6f672d2d65ab9e40b41c120fd71ea2d88ac960e09e9d15d5"
+    }
+  }
+}

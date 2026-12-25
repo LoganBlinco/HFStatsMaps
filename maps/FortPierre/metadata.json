@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "FortPierre",
+  "displayName": "Fort Pierre",
+  "aliases": [
+    "Fort Pierre",
+    "FortPierre"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -271.0,
+      "maxX": 329.0,
+      "minZ": -275.0,
+      "maxZ": 325.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -271.0,
+    "maxX": 329.0,
+    "minZ": -275.0,
+    "maxZ": 325.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.813,
+    "maxHeight": 16.7058,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "95a30e7f43e6ac830d2345d65cac1c8426f0605b67dc4625b315752b1e0ba830"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "02ab22df23f75588cdc20eefdf03bd8b75d2cae9bfbf628667df705d876320cb"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "3e5249e2afe75b03a52c8ec229b681d36a984c1884d06f7cd9ec32c46eed372f"
+    }
+  }
+}

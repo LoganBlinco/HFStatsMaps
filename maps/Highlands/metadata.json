@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Highlands",
+  "displayName": "Highlands",
+  "aliases": [
+    "Highlands"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -225.60000610351562,
+      "maxX": 216.39999389648438,
+      "minZ": -207.39999389648438,
+      "maxZ": 234.60000610351562
+    }
+  },
+  "terrainBounds": {
+    "minX": -225.60000610351562,
+    "maxX": 216.39999389648438,
+    "minZ": -207.39999389648438,
+    "maxZ": 234.60000610351562
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -6.7564,
+    "maxHeight": 50.7361,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "30a9b597d9a248c4776c7f14d9e6623f577b99257fdd8b81c6a26ec3669cd274"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "97ff5858c68660b562f9b0eff5a7f132c3ca6bc2978c9acdf455a317b1a2b3de"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "2a983d47d89cd53fee30710aa1cf780c6b6e98f41756e6c233ad78e1167b2be7"
+    }
+  }
+}

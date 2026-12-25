@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "BunkerHill",
+  "displayName": "Bunker Hill",
+  "aliases": [
+    "Bunker Hill",
+    "BunkerHill"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -485.74289429187775,
+      "maxX": 414.25710570812225,
+      "minZ": -354.1629223525524,
+      "maxZ": 545.8370776474476
+    }
+  },
+  "terrainBounds": {
+    "minX": -485.74289429187775,
+    "maxX": 414.25710570812225,
+    "minZ": -354.1629223525524,
+    "maxZ": 545.8370776474476
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -20.0769,
+    "maxHeight": 25.9952,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "76cbfe61856bf352a40ee2088af487f09ff597b90da5963cb56accfeee83d6bb"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "75e650ed7519e655f68f346e8484c5a9a53276f470f20730a6fee7748a9030d4"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "c0fab4bd1b2274e4d3d86c7d13b5212100c41696052ebd96fdaa01e120c48358"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Boston",
+  "displayName": "Boston",
+  "aliases": [
+    "Boston"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -485.0164566040039,
+      "maxX": 514.9835433959961,
+      "minZ": -507.6035842895508,
+      "maxZ": 492.3964157104492
+    }
+  },
+  "terrainBounds": {
+    "minX": -485.0164566040039,
+    "maxX": 514.9835433959961,
+    "minZ": -507.6035842895508,
+    "maxZ": 492.3964157104492
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -24.9112,
+    "maxHeight": 18.7988,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "ce8952c5956012dcd4e16092e6eab8f0d0265e286fc95a97a0ddbeab76aa041a"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "4a3f123ff51bfc758b602f534f8b156c8585914431c0c1d6aa79587862d66df4"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "07be1c38ebab4f91d6c8dd6eb3c82dbae8a69280f1d2bbe34e09da6fda656289"
+    }
+  }
+}

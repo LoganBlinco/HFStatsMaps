@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "KingGeorge",
+  "displayName": "King George",
+  "aliases": [
+    "King George",
+    "KingGeorge"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -141.0,
+      "maxX": 179.0,
+      "minZ": -145.60000610351562,
+      "maxZ": 174.39999389648438
+    }
+  },
+  "terrainBounds": {
+    "minX": -141.0,
+    "maxX": 179.0,
+    "minZ": -145.60000610351562,
+    "maxZ": 174.39999389648438
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -3.4,
+    "maxHeight": 16.6,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "0a4aa075fbfcca6ca22fa7af3fc47fbf6c171d46dac6a3525b85e022e172fe23"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "85ce61a0bbe1470089ad22499f8855ba74c93a7080d33921db49041d4d8b77ea"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "761ed7e074cba0dc1b195db5600c89df222047e8659a0f6cea405514eb8f6828"
+    }
+  }
+}

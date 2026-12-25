@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "DrillGrounds",
+  "displayName": "Drill Grounds",
+  "aliases": [
+    "Drill Grounds",
+    "DrillGrounds"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -512.8863525390625,
+      "maxX": 487.1136474609375,
+      "minZ": -395.8795471191406,
+      "maxZ": 604.1204528808594
+    }
+  },
+  "terrainBounds": {
+    "minX": -512.8863525390625,
+    "maxX": 487.1136474609375,
+    "minZ": -395.8795471191406,
+    "maxZ": 604.1204528808594
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -8.0,
+    "maxHeight": 39.9949,
+    "contourInterval": 2.0,
+    "majorContourInterval": 10.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "9c9d1266a822dce578fec549cef28ffbf5d6fbfa2607f43c62780d7ba765ed3b"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "48158f5cbda9400b1ad4cb15f3dce315303fcb23e5b55ef4e24977bdfa5c66a5"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "242192a3dc4da5b9c1e054148cb6a639184ae73cdf74c6e6bb5c519a64993d52"
+    }
+  }
+}

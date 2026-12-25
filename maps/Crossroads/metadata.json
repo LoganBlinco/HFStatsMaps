@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Crossroads",
+  "displayName": "Crossroads",
+  "aliases": [
+    "Crossroads"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -200.10963439941406,
+      "maxX": 199.89036560058594,
+      "minZ": -200.2765293121338,
+      "maxZ": 199.7234706878662
+    }
+  },
+  "terrainBounds": {
+    "minX": -200.10963439941406,
+    "maxX": 199.89036560058594,
+    "minZ": -200.2765293121338,
+    "maxZ": 199.7234706878662
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": 0.0,
+    "maxHeight": 19.1906,
+    "contourInterval": 1.0,
+    "majorContourInterval": 5.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "92e9ada8a2bf3205567d3c6484a62c8182223b2dd769eb160380a74d34f48763"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "b5319d172617c395ca7b63f1753af03abf819d751098c718722c64df08694dfc"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "5b343c87e5153783df75c0c3ae89aab0c11c1650c271229d0d94397dcfeb198a"
+    }
+  }
+}

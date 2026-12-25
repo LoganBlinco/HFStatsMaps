@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "HillsofTyrol",
+  "displayName": "Hills of Tyrol",
+  "aliases": [
+    "Hills of Tyrol",
+    "HillsofTyrol"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -335.0,
+      "maxX": 365.0,
+      "minZ": -361.0,
+      "maxZ": 339.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -335.0,
+    "maxX": 365.0,
+    "minZ": -361.0,
+    "maxZ": 339.0
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -9.3864,
+    "maxHeight": 65.4534,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "f4958acf7c66fc8412bee457fcf7b5892bbebd3805b06df7921a4b69fa2e52f9"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "5e865672ff7ffb49eb6b3d830e3c607d21b6038297e31964efcda56f983ac8fc"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "7977b8b1b0ed60b132e4d32b3f4d07b569dcab98bf0afcb6265a24d46b2665a2"
+    }
+  }
+}

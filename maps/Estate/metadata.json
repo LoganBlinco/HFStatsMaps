@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "Estate",
+  "displayName": "Estate",
+  "aliases": [
+    "Estate"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -296.62640380859375,
+      "maxX": 303.37359619140625,
+      "minZ": -293.8043403625488,
+      "maxZ": 306.1956596374512
+    }
+  },
+  "terrainBounds": {
+    "minX": -296.62640380859375,
+    "maxX": 303.37359619140625,
+    "minZ": -293.8043403625488,
+    "maxZ": 306.1956596374512
+  },
+  "playableBounds": null,
+  "terrain": {
+    "minHeight": -9.9994,
+    "maxHeight": 81.4369,
+    "contourInterval": 5.0,
+    "majorContourInterval": 20.0
+  },
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "2960e65bbfd91945cd8bd521938bb939f8ad0f19312e08d5bf59f18c6138c1dd"
+    },
+    "tactical": {
+      "file": "tactical.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "79fc8e824d85106caaa514f533b615c9e8dd60b3005b0d6e7fbef7468b08ac10"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "ed6b6ed4d420441abe6c26dafd458de5a6768c3a56fcc34609d565c98532e912"
+    }
+  }
+}
