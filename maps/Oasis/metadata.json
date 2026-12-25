@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "Oasis",
+  "displayName": "Oasis",
+  "aliases": [
+    "Oasis"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -312.0,
+      "maxX": 288.0,
+      "minZ": -292.0,
+      "maxZ": 308.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -312.0,
+    "maxX": 288.0,
+    "minZ": -292.0,
+    "maxZ": 308.0
+  },
+  "playableBounds": null,
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "372c0a618abd50b216c4405ddb42bbe3e2c46b7ff0c683cf141de3fa93f0b000"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "c1f365f3b790e28e397594a40dbe541f017516a04ccd89228293e76241442eb6"
+    }
+  }
+}

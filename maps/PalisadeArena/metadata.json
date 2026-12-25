@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "PalisadeArena",
+  "displayName": "Palisade Arena",
+  "aliases": [
+    "Palisade Arena",
+    "PalisadeArena"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -209.5,
+      "maxX": 190.5,
+      "minZ": -191.8000030517578,
+      "maxZ": 208.1999969482422
+    }
+  },
+  "terrainBounds": {
+    "minX": -209.5,
+    "maxX": 190.5,
+    "minZ": -191.8000030517578,
+    "maxZ": 208.1999969482422
+  },
+  "playableBounds": null,
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "04c79563d228e0fffef012486f8eaca0075db54075a2a8733fe557393f740516"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "d1859309438002701596009335ef53b39492c4188d087b96775dfed34d4722dc"
+    }
+  }
+}

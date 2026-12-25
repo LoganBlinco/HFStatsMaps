@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "CrossHills",
+  "displayName": "Cross Hills",
+  "aliases": [
+    "Cross Hills",
+    "CrossHills"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -174.0,
+      "maxX": 176.0,
+      "minZ": -172.0,
+      "maxZ": 178.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -174.0,
+    "maxX": 176.0,
+    "minZ": -172.0,
+    "maxZ": 178.0
+  },
+  "playableBounds": null,
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "ae38682208a1d976c85bb95db1399287b873dfcbfafb9b17b972ef19dcc456e9"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "0e2a10d2852eddfa1a5d4ba42832eae3dfcf07d06044886718d1fd43cf106f7c"
+    }
+  }
+}

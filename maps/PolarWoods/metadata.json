@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "PolarWoods",
+  "displayName": "Polar Woods",
+  "aliases": [
+    "Polar Woods",
+    "PolarWoods"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -314.0,
+      "maxX": 286.0,
+      "minZ": -270.0,
+      "maxZ": 330.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -314.0,
+    "maxX": 286.0,
+    "minZ": -270.0,
+    "maxZ": 330.0
+  },
+  "playableBounds": null,
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d1f280ebeb2f38ddfd2a58d4ebfc6144411464c40913a078adb4bd034e93db70"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "209f8a1c30851ca6002cf4d6d923d4f05bf72f55de88cfed32673ac30516f785"
+    }
+  }
+}

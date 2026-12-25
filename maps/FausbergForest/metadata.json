@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "FausbergForest",
+  "displayName": "Fausberg Forest",
+  "aliases": [
+    "Fausberg Forest",
+    "FausbergForest"
+  ],
+  "projection": {
+    "type": "orthographic",
+    "horizontalAxis": "x",
+    "verticalAxis": "z",
+    "north": "+z",
+    "units": "metres",
+    "bounds": {
+      "minX": -363.0,
+      "maxX": 337.0,
+      "minZ": -311.0,
+      "maxZ": 389.0
+    }
+  },
+  "terrainBounds": {
+    "minX": -363.0,
+    "maxX": 337.0,
+    "minZ": -311.0,
+    "maxZ": 389.0
+  },
+  "playableBounds": null,
+  "images": {
+    "satellite": {
+      "file": "satellite.webp",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "27a300da917f7975b6524ea5663219fedc861db7406ec1371eeed61a504145f8"
+    },
+    "thumbnail": {
+      "file": "thumbnail.webp",
+      "width": 384,
+      "height": 384,
+      "sha256": "84f7d968996c1b72cadd51ab03dd6f2f9a285a7ed9924c32cf7aa7a645426995"
+    }
+  }
+}
