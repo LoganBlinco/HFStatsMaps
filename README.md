@@ -1,6 +1,6 @@
 # HFStatsMaps
 
-Static north-up Holdfast map data. No hosting service, runtime dependencies or credentials are required. These renders were generated offline from a local build. Confirm distribution permission before publishing or sharing the imagery.
+Static north-up Holdfast map data. No hosting service, runtime dependencies or credentials are required. These renders were generated offline from a local build.
 
 ## Website integration
 
@@ -23,4 +23,4 @@ const pixelY = v * imageHeight;
 
 Coordinates describe image edges. A fraction outside [0,1] indicates a point outside the image. Apply the same pan, scale and letterboxing to markers and image. Ignore player Y. Terrain bounds describe the main terrain. Null playableBounds means the gameplay boundary is unknown.
 
-SHA-256 values cover the exact metadata or image bytes. Use the pinned commit to version the catalogue and the hashes to invalidate cached assets. Regenerate with MapData's export_maps.py. No raw game assets, replay data or player identifiers belong here.
+SHA-256 values cover the exact metadata or image bytes. Use the pinned commit to version the catalogue and the hashes to invalidate cached assets. Regenerate with HFStatsMapGenerator's export_maps.py. No raw game assets, replay data or player identifiers belong here.
